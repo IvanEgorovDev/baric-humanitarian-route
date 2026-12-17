@@ -1,4 +1,20 @@
 .map-view {
   position: absolute;
   inset: 0;
+  background: #f4f1ea; /* shown behind local roads when tiles are off */
+}
+
+.map-tiles-toggle {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 12px;
+  background: rgba(255, 255, 255, 0.92);
+  border-radius: 8px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  cursor: pointer;
 }
