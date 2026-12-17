@@ -30,41 +30,69 @@ const smallOther = Object.fromEntries(
   ]),
 ) as Record<StopCategory, Style>;
 
+export type StopState = "todo" | "next" | "done";
+
+const DONE_COLOR = "#9ca3af";
+
 /**
  * Own stops: circle in the category colour with the visiting order inside.
+ * Done stops turn grey and sink below; the next stop is larger with a ring in the route colour.
  * Circle = "obstacle" (always drawn, pushes road labels away); number = "none" (always drawn).
  */
-const markerCache = new Map<string, Style>();
-function numberedMarker(cat: StopCategory, seq: number, large: boolean): Style {
-  const key = `${cat}|${seq}|${large}`;
-  let style = markerCache.get(key);
-  if (!style) {
+const markerCache = new Map<string, Style[]>();
+function numberedMarker(cat: StopCategory, seq: number, large: boolean, state: StopState, ringColor: string): Style[] {
+  const key = `${cat}|${seq}|${large}|${state}|${ringColor}`;
+  let styles = markerCache.get(key);
+  if (!styles) {
     const threeDigits = seq >= 100;
-    style = new Style({
-      image: new Circle({
-        radius: (large ? 12 : 9.5) + (threeDigits ? 1.5 : 0),
-        fill: new Fill({ color: STOP_CATEGORY_META[cat].color }),
-        stroke: new Stroke({ color: "#ffffff", width: 2 }),
-        declutterMode: "obstacle",
+    const next = state === "next";
+    const radius = (large || next ? 12 : 9.5) + (threeDigits ? 1.5 : 0) + (next ? 2 : 0);
+    // z: next on top, then open stops (earlier first), done stops at the bottom.
+    const zIndex = next ? 30000 : state === "done" ? 1000 - seq : 20000 - seq;
+    styles = [];
+    if (next) {
+      styles.push(
+        new Style({
+          image: new Circle({
+            radius: radius + 5,
+            fill: new Fill({ color: withAlpha(ringColor, 0.25) }),
+            stroke: new Stroke({ color: ringColor, width: 3 }),
+            declutterMode: "none",
+          }),
+          zIndex,
+        }),
+      );
+    }
+    styles.push(
+      new Style({
+        image: new Circle({
+          radius,
+          fill: new Fill({ color: state === "done" ? DONE_COLOR : STOP_CATEGORY_META[cat].color }),
+          stroke: new Stroke({ color: "#ffffff", width: 2 }),
+          declutterMode: "obstacle",
+        }),
+        text: new Text({
+          text: state === "done" ? "✓" : String(seq),
+          font: `bold ${large || next ? 12 : threeDigits ? 9 : 10}px system-ui, sans-serif`,
+          fill: new Fill({ color: "#ffffff" }),
+          stroke: new Stroke({ color: "rgba(0,0,0,0.25)", width: 2 }),
+          declutterMode: "none",
+        }),
+        zIndex,
       }),
-      text: new Text({
-        text: String(seq),
-        font: `bold ${large ? 12 : threeDigits ? 9 : 10}px system-ui, sans-serif`,
-        fill: new Fill({ color: "#ffffff" }),
-        stroke: new Stroke({ color: "rgba(0,0,0,0.25)", width: 2 }),
-        declutterMode: "none",
-      }),
-      zIndex: 10000 - seq, // earlier stops on top when they overlap
-    });
-    markerCache.set(key, style);
+    );
+    markerCache.set(key, styles);
   }
-  return style;
+  return styles;
 }
 
 export interface StopVisibility {
   mine: CarId;
   isCarVisible: (car: CarId) => boolean;
   isCategoryVisible: (cat: StopCategory) => boolean;
+  /** Progress state of one of my stops. */
+  stopState: (id: string) => StopState;
+  ringColor: string;
 }
 
 export function createStopsLayer(data: RoutesData, vis: StopVisibility) {
@@ -72,6 +100,7 @@ export function createStopsLayer(data: RoutesData, vis: StopVisibility) {
     car.stops.map(
       (s, i) =>
         new Feature({
+          id: s.id,
           car: car.id,
           seq: i + 1,
           category: s.category,
@@ -88,11 +117,12 @@ export function createStopsLayer(data: RoutesData, vis: StopVisibility) {
     if (car !== vis.mine) return smallOther[cat];
 
     const seq = feature.get("seq") as number;
-    const marker = numberedMarker(cat, seq, resolution < LARGE_MAX_RESOLUTION);
+    const state = vis.stopState(feature.get("id") as string);
+    const marker = numberedMarker(cat, seq, resolution < LARGE_MAX_RESOLUTION, state, vis.ringColor);
     const name = feature.get("name") as string | null;
     if (!name || resolution >= NAME_MAX_RESOLUTION) return marker;
     return [
-      marker,
+      ...marker,
       new Style({
         text: new Text({
           text: name,

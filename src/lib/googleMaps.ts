@@ -43,3 +43,9 @@ export function googleMapsLinks(route: CarRoute, depot: RoutesData["depot"]): Ma
   }
   return links;
 }
+
+/** Turn-by-turn directions from the current location to one point. */
+export function navigateUrl(lat: number, lon: number) {
+  const params = new URLSearchParams({ api: "1", destination: coord(lat, lon), travelmode: "driving" });
+  return `https://www.google.com/maps/dir/?${params}`;
+}
