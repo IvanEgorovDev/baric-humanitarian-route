@@ -1,0 +1,7623 @@
+{
+ "type": "FeatureCollection",
+ "attribution": "© OpenStreetMap contributors (ODbL); © Overture Maps Foundation (CDLA-Permissive-2.0)",
+ "generated": "2026-12-17T22:55:57.851Z",
+ "maxStops": 600,
+ "features": [
+  {
+   "type": "Feature",
+   "id": "osm/node/3885123967",
+   "properties": {
+    "id": "osm/node/3885123967",
+    "category": "bus_stop",
+    "name": "Sremčica /Naselje Gorica/",
+    "source": "osm",
+    "sources": [
+     "osm/node/3885123967"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.384795,
+     44.689251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/3885123968",
+   "properties": {
+    "id": "osm/node/3885123968",
+    "category": "bus_stop",
+    "name": "Sremčica /Ulaz/",
+    "source": "osm",
+    "sources": [
+     "osm/node/3885123968",
+     "osm/node/3885123969",
+     "osm/node/4712312002",
+     "osm/node/4712312003"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381452,
+     44.687715
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712280519",
+   "properties": {
+    "id": "osm/node/4712280519",
+    "category": "bus_stop",
+    "name": "V. Moštanica /Centar/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712280519",
+     "osm/node/4712280520"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.35338,
+     44.66581
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712311990",
+   "properties": {
+    "id": "osm/node/4712311990",
+    "category": "bus_stop",
+    "name": "MZ Velika Moštanica",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712311990",
+     "osm/node/4712311991"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.352831,
+     44.66988
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712311992",
+   "properties": {
+    "id": "osm/node/4712311992",
+    "category": "bus_stop",
+    "name": "Dobrivoja Jovanovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712311992",
+     "osm/node/4712311993"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.351722,
+     44.673773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712311994",
+   "properties": {
+    "id": "osm/node/4712311994",
+    "category": "bus_stop",
+    "name": "Dobrivoja Jovanovića /Igralište/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712311994",
+     "osm/node/4712311995"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.352089,
+     44.678575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712311996",
+   "properties": {
+    "id": "osm/node/4712311996",
+    "category": "bus_stop",
+    "name": "Dobrivoja Jovanovića 2. Deo",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712311996",
+     "osm/node/4712311997"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.352528,
+     44.680601
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712311998",
+   "properties": {
+    "id": "osm/node/4712311998",
+    "category": "bus_stop",
+    "name": "Velika Moštanica /Ulaz/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712311998",
+     "osm/node/4712311999"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.354051,
+     44.683413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712312000",
+   "properties": {
+    "id": "osm/node/4712312000",
+    "category": "bus_stop",
+    "name": "Velika Moštanica /Groblje/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712312000",
+     "osm/node/4712312001"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.359996,
+     44.684593
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387129",
+   "properties": {
+    "id": "osm/node/4712387129",
+    "category": "bus_stop",
+    "name": "Pećani",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387129",
+     "osm/node/4712387130"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.317619,
+     44.697712
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387131",
+   "properties": {
+    "id": "osm/node/4712387131",
+    "category": "bus_stop",
+    "name": "Zelengora",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387131",
+     "osm/node/4712387132"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.311631,
+     44.68966
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387133",
+   "properties": {
+    "id": "osm/node/4712387133",
+    "category": "bus_stop",
+    "name": "Umka - centar",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387133",
+     "osm/node/4712387135"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.305286,
+     44.681087
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387134",
+   "properties": {
+    "id": "osm/node/4712387134",
+    "category": "bus_stop",
+    "name": "Umka - centar",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387134"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.303392,
+     44.678625
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387137",
+   "properties": {
+    "id": "osm/node/4712387137",
+    "category": "bus_stop",
+    "name": "Rucka 1",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387137",
+     "osm/node/4712387138"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.302445,
+     44.675577
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387139",
+   "properties": {
+    "id": "osm/node/4712387139",
+    "category": "bus_stop",
+    "name": "Rucka 2",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387139",
+     "osm/node/4712387140"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.304662,
+     44.671452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387141",
+   "properties": {
+    "id": "osm/node/4712387141",
+    "category": "bus_stop",
+    "name": "Rucka 3",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387141",
+     "osm/node/4712387142"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.306054,
+     44.664436
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387143",
+   "properties": {
+    "id": "osm/node/4712387143",
+    "category": "bus_stop",
+    "name": "Rucka 4",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387143",
+     "osm/node/4712387144"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.309779,
+     44.661102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712387145",
+   "properties": {
+    "id": "osm/node/4712387145",
+    "category": "bus_stop",
+    "name": "Rucka /Okretnica/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712387145",
+     "osm/node/13435892772"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.315174,
+     44.65587
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712388950",
+   "properties": {
+    "id": "osm/node/4712388950",
+    "category": "bus_stop",
+    "name": "Umka - Izlaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712388950",
+     "osm/node/4712388951"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.312282,
+     44.685213
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403717",
+   "properties": {
+    "id": "osm/node/4712403717",
+    "category": "bus_stop",
+    "name": "Umka - Karađorđeva",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403717",
+     "osm/node/4712403718"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.319425,
+     44.690725
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403719",
+   "properties": {
+    "id": "osm/node/4712403719",
+    "category": "bus_stop",
+    "name": "Blagoja Rankovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403719",
+     "osm/node/4712403720"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.323661,
+     44.69772
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403721",
+   "properties": {
+    "id": "osm/node/4712403721",
+    "category": "bus_stop",
+    "name": "Pećani /Škola/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403721",
+     "osm/node/4712403722"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.331402,
+     44.692285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403723",
+   "properties": {
+    "id": "osm/node/4712403723",
+    "category": "bus_stop",
+    "name": "Pećani (Groblje)",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403723",
+     "osm/node/4712403724"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.336438,
+     44.690092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403727",
+   "properties": {
+    "id": "osm/node/4712403727",
+    "category": "bus_stop",
+    "name": "V. Moštanica - Crkva",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403727",
+     "osm/node/4712403728"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.340714,
+     44.684143
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403729",
+   "properties": {
+    "id": "osm/node/4712403729",
+    "category": "bus_stop",
+    "name": "V. Moštanica - Ekonom.",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403729",
+     "osm/node/4712403730"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.345348,
+     44.677212
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712403731",
+   "properties": {
+    "id": "osm/node/4712403731",
+    "category": "bus_stop",
+    "name": "Milije Marinkovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712403731",
+     "osm/node/4712403732"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.358392,
+     44.66091
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416705",
+   "properties": {
+    "id": "osm/node/4712416705",
+    "category": "bus_stop",
+    "name": "Stanićeva",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416705",
+     "osm/node/4712416706"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.360699,
+     44.657281
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416707",
+   "properties": {
+    "id": "osm/node/4712416707",
+    "category": "bus_stop",
+    "name": "Lipovačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416707",
+     "osm/node/4712416708"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.365569,
+     44.655158
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416709",
+   "properties": {
+    "id": "osm/node/4712416709",
+    "category": "bus_stop",
+    "name": "Radovanovićevo",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416709",
+     "osm/node/4712416710"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.371437,
+     44.650243
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416711",
+   "properties": {
+    "id": "osm/node/4712416711",
+    "category": "bus_stop",
+    "name": "Veliki Trafo",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416711",
+     "osm/node/4712416712"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.378073,
+     44.643894
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416713",
+   "properties": {
+    "id": "osm/node/4712416713",
+    "category": "bus_stop",
+    "name": "Mali Trafo",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416713",
+     "osm/node/4712416714"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.378217,
+     44.639197
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4712416715",
+   "properties": {
+    "id": "osm/node/4712416715",
+    "category": "bus_stop",
+    "name": "Velika Moštanica - M",
+    "source": "osm",
+    "sources": [
+     "osm/node/4712416715",
+     "osm/node/4712416716"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.38186,
+     44.633361
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113310",
+   "properties": {
+    "id": "osm/node/4721113310",
+    "category": "bus_stop",
+    "name": "Sremčica /Izlaz/",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113310",
+     "osm/node/4721113311"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.399367,
+     44.65534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113312",
+   "properties": {
+    "id": "osm/node/4721113312",
+    "category": "bus_stop",
+    "name": "Vašarska",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113312",
+     "osm/node/4721113313"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.397701,
+     44.660367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113314",
+   "properties": {
+    "id": "osm/node/4721113314",
+    "category": "bus_stop",
+    "name": "Mirkovićeva",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113314",
+     "osm/node/4721113315"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.398227,
+     44.662953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113316",
+   "properties": {
+    "id": "osm/node/4721113316",
+    "category": "bus_stop",
+    "name": "Tesarska",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113316",
+     "osm/node/4721113317"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.399455,
+     44.665456
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113318",
+   "properties": {
+    "id": "osm/node/4721113318",
+    "category": "bus_stop",
+    "name": "Tomaška",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113318",
+     "osm/node/4721113319"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.396334,
+     44.670507
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113320",
+   "properties": {
+    "id": "osm/node/4721113320",
+    "category": "bus_stop",
+    "name": "Jeličićev Venac",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113320",
+     "osm/node/4721113321"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.394127,
+     44.673675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113322",
+   "properties": {
+    "id": "osm/node/4721113322",
+    "category": "bus_stop",
+    "name": "Sremčica (Centar)",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113322",
+     "osm/node/4721113323"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.390657,
+     44.677003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113324",
+   "properties": {
+    "id": "osm/node/4721113324",
+    "category": "bus_stop",
+    "name": "Obrenovačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113324",
+     "osm/node/4721113325"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.386038,
+     44.681131
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113326",
+   "properties": {
+    "id": "osm/node/4721113326",
+    "category": "bus_stop",
+    "name": "Šumske Ekonomije",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113326"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.383499,
+     44.683976
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113327",
+   "properties": {
+    "id": "osm/node/4721113327",
+    "category": "bus_stop",
+    "name": "Šumske Ekonomije",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113327"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.382781,
+     44.685427
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721113328",
+   "properties": {
+    "id": "osm/node/4721113328",
+    "category": "bus_stop",
+    "name": "Gorica",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721113328",
+     "osm/node/4721113329"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.380408,
+     44.693153
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/4721173179",
+   "properties": {
+    "id": "osm/node/4721173179",
+    "category": "bus_stop",
+    "name": "Sare Bernar",
+    "source": "osm",
+    "sources": [
+     "osm/node/4721173179",
+     "osm/node/4721173180"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.378295,
+     44.69719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964980371",
+   "properties": {
+    "id": "osm/node/5964980371",
+    "category": "health",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964980371",
+     "osm/way/770896718"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.259833,
+     44.65239
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964982623",
+   "properties": {
+    "id": "osm/node/5964982623",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964982623"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.270557,
+     44.656674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964982909",
+   "properties": {
+    "id": "osm/node/5964982909",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964982909"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.268519,
+     44.64973
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964982942",
+   "properties": {
+    "id": "osm/node/5964982942",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964982942",
+     "osm/node/5964985450"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.293863,
+     44.647805
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964985676",
+   "properties": {
+    "id": "osm/node/5964985676",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964985676"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.308383,
+     44.638298
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964987847",
+   "properties": {
+    "id": "osm/node/5964987847",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964987847"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.302237,
+     44.646913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/5964997547",
+   "properties": {
+    "id": "osm/node/5964997547",
+    "category": "health",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/5964997547"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.302454,
+     44.647099
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6365184289",
+   "properties": {
+    "id": "osm/node/6365184289",
+    "category": "grocery",
+    "name": "Aman",
+    "source": "osm",
+    "sources": [
+     "osm/node/6365184289"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.382724,
+     44.690342
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6367424825",
+   "properties": {
+    "id": "osm/node/6367424825",
+    "category": "bus_stop",
+    "name": "Moštanička (Novo Naselje)",
+    "source": "osm",
+    "sources": [
+     "osm/node/6367424825",
+     "osm/node/6367424826"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.374639,
+     44.687449
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6533690762",
+   "properties": {
+    "id": "osm/node/6533690762",
+    "category": "grocery",
+    "name": "Lidl",
+    "source": "osm",
+    "sources": [
+     "osm/node/6533690762",
+     "overture/67a25054-8f13-44ba-bcf4-7d807443e6de"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.189092,
+     44.648969
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6721723905",
+   "properties": {
+    "id": "osm/node/6721723905",
+    "category": "grocery",
+    "name": "Vule Market",
+    "source": "osm",
+    "sources": [
+     "osm/node/6721723905"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.391841,
+     44.676249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815734885",
+   "properties": {
+    "id": "osm/node/6815734885",
+    "category": "bus_stop",
+    "name": "Barič - Izlaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815734885",
+     "osm/node/6815734886"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.235385,
+     44.649881
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815744685",
+   "properties": {
+    "id": "osm/node/6815744685",
+    "category": "bus_stop",
+    "name": "Barič - Kolonija",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815744685",
+     "osm/node/6815744785"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.247609,
+     44.651052
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815744786",
+   "properties": {
+    "id": "osm/node/6815744786",
+    "category": "bus_stop",
+    "name": "Barič - Rampa",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815744786",
+     "osm/node/6815744885",
+     "osm/node/13435891405",
+     "osm/node/13435891406"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.259519,
+     44.652132
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815744787",
+   "properties": {
+    "id": "osm/node/6815744787",
+    "category": "bus_stop",
+    "name": "Umka - Rasadnik",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815744787",
+     "osm/node/13435885778"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.297353,
+     44.670721
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815744886",
+   "properties": {
+    "id": "osm/node/6815744886",
+    "category": "bus_stop",
+    "name": "Barič - Vinogradi",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815744886",
+     "osm/node/6815744887"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.270542,
+     44.656835
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/6815744985",
+   "properties": {
+    "id": "osm/node/6815744985",
+    "category": "bus_stop",
+    "name": "Duboko",
+    "source": "osm",
+    "sources": [
+     "osm/node/6815744985",
+     "osm/node/6815744986",
+     "osm/node/13435891241",
+     "osm/node/13435891320"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.288506,
+     44.663618
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8294951530",
+   "properties": {
+    "id": "osm/node/8294951530",
+    "category": "bus_stop",
+    "name": "FK Moštanica",
+    "source": "osm",
+    "sources": [
+     "osm/node/8294951530",
+     "osm/node/8294951534"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.35525,
+     44.668112
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8294951531",
+   "properties": {
+    "id": "osm/node/8294951531",
+    "category": "bus_stop",
+    "name": "Živojina Tabakovića (Srednji Kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/8294951531",
+     "osm/node/8294951533"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.357737,
+     44.671008
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8294951532",
+   "properties": {
+    "id": "osm/node/8294951532",
+    "category": "bus_stop",
+    "name": "Velika Moštanica (Živojina Tabakovića)",
+    "source": "osm",
+    "sources": [
+     "osm/node/8294951532"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.36065,
+     44.674142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8313117688",
+   "properties": {
+    "id": "osm/node/8313117688",
+    "category": "bus_stop",
+    "name": "Moračko Brdo",
+    "source": "osm",
+    "sources": [
+     "osm/node/8313117688",
+     "osm/node/8313117689"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.315215,
+     44.68796
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8645166554",
+   "properties": {
+    "id": "osm/node/8645166554",
+    "category": "bus_stop",
+    "name": "Obrenovac - Topolice",
+    "source": "osm",
+    "sources": [
+     "osm/node/8645166554",
+     "osm/node/8645193322"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.209718,
+     44.655398
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8959623951",
+   "properties": {
+    "id": "osm/node/8959623951",
+    "category": "bus_stop",
+    "name": "Naselje Samar",
+    "source": "osm",
+    "sources": [
+     "osm/node/8959623951",
+     "osm/node/8959623952"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.294646,
+     44.652957
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/8959623953",
+   "properties": {
+    "id": "osm/node/8959623953",
+    "category": "bus_stop",
+    "name": "Mala Moštanica - brdo",
+    "source": "osm",
+    "sources": [
+     "osm/node/8959623953",
+     "osm/node/8959623954",
+     "osm/node/13435891131",
+     "osm/node/13435891225"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.294298,
+     44.648308
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/9935244905",
+   "properties": {
+    "id": "osm/node/9935244905",
+    "category": "health",
+    "name": "Ambulanta Zabrežje",
+    "source": "osm",
+    "sources": [
+     "osm/node/9935244905"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202806,
+     44.68339
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/9994617992",
+   "properties": {
+    "id": "osm/node/9994617992",
+    "category": "grocery",
+    "name": "DriveCafe",
+    "source": "osm",
+    "sources": [
+     "osm/node/9994617992"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.193514,
+     44.650348
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/9994756302",
+   "properties": {
+    "id": "osm/node/9994756302",
+    "category": "grocery",
+    "name": "DriveCafe",
+    "source": "osm",
+    "sources": [
+     "osm/node/9994756302"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3038,
+     44.678827
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/9994787788",
+   "properties": {
+    "id": "osm/node/9994787788",
+    "category": "grocery",
+    "name": "DriveCafe",
+    "source": "osm",
+    "sources": [
+     "osm/node/9994787788"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381737,
+     44.689439
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10047097312",
+   "properties": {
+    "id": "osm/node/10047097312",
+    "category": "grocery",
+    "name": "Fresh Corner",
+    "source": "osm",
+    "sources": [
+     "osm/node/10047097312"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.349691,
+     44.594502
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10047272519",
+   "properties": {
+    "id": "osm/node/10047272519",
+    "category": "grocery",
+    "name": "Fresh Corner",
+    "source": "osm",
+    "sources": [
+     "osm/node/10047272519"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.185596,
+     44.653121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10066503730",
+   "properties": {
+    "id": "osm/node/10066503730",
+    "category": "bus_stop",
+    "name": "Bazeni",
+    "source": "osm",
+    "sources": [
+     "osm/node/10066503730",
+     "osm/node/10599216813"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.216772,
+     44.655419
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10115361555",
+   "properties": {
+    "id": "osm/node/10115361555",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/node/10115361555"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.213256,
+     44.658381
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10157034384",
+   "properties": {
+    "id": "osm/node/10157034384",
+    "category": "grocery",
+    "name": "Mini Market",
+    "source": "osm",
+    "sources": [
+     "osm/node/10157034384"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.208565,
+     44.655252
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10157200326",
+   "properties": {
+    "id": "osm/node/10157200326",
+    "category": "grocery",
+    "name": "Mini Market",
+    "source": "osm",
+    "sources": [
+     "osm/node/10157200326",
+     "osm/node/10157200330"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.313019,
+     44.691712
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10599182003",
+   "properties": {
+    "id": "osm/node/10599182003",
+    "category": "bus_stop",
+    "name": "Vuka Karadžića",
+    "source": "osm",
+    "sources": [
+     "osm/node/10599182003"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203885,
+     44.657367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10599196998",
+   "properties": {
+    "id": "osm/node/10599196998",
+    "category": "bus_stop",
+    "name": "OŠ - J.J. Zmaj",
+    "source": "osm",
+    "sources": [
+     "osm/node/10599196998"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.193559,
+     44.651683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10599216809",
+   "properties": {
+    "id": "osm/node/10599216809",
+    "category": "bus_stop",
+    "name": "Naselje Dudovi",
+    "source": "osm",
+    "sources": [
+     "osm/node/10599216809",
+     "osm/node/10599216810"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.208844,
+     44.65867
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10605935443",
+   "properties": {
+    "id": "osm/node/10605935443",
+    "category": "bus_stop",
+    "name": "Mislođin - r",
+    "source": "osm",
+    "sources": [
+     "osm/node/10605935443",
+     "osm/node/10605935444"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.225003,
+     44.651324
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10605988905",
+   "properties": {
+    "id": "osm/node/10605988905",
+    "category": "bus_stop",
+    "name": "Obrenovac AS",
+    "source": "osm",
+    "sources": [
+     "osm/node/10605988905"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197935,
+     44.656168
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10605988906",
+   "properties": {
+    "id": "osm/node/10605988906",
+    "category": "bus_stop",
+    "name": "Obrenovac AS",
+    "source": "osm",
+    "sources": [
+     "osm/node/10605988906"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.196059,
+     44.655389
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10846679100",
+   "properties": {
+    "id": "osm/node/10846679100",
+    "category": "bus_stop",
+    "name": "Stara banja",
+    "source": "osm",
+    "sources": [
+     "osm/node/10846679100",
+     "osm/node/10846679102"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202461,
+     44.651385
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/10846679101",
+   "properties": {
+    "id": "osm/node/10846679101",
+    "category": "bus_stop",
+    "name": "Crkva",
+    "source": "osm",
+    "sources": [
+     "osm/node/10846679101",
+     "osm/node/10846679103"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197602,
+     44.648888
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11116032760",
+   "properties": {
+    "id": "osm/node/11116032760",
+    "category": "bus_stop",
+    "name": "Mihajla Desančića",
+    "source": "osm",
+    "sources": [
+     "osm/node/11116032760",
+     "osm/node/11116032761"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.254417,
+     44.61893
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11124973952",
+   "properties": {
+    "id": "osm/node/11124973952",
+    "category": "bus_stop",
+    "name": "Jasenak (Topolska)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11124973952",
+     "osm/node/11124973953"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.250521,
+     44.619223
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11128724796",
+   "properties": {
+    "id": "osm/node/11128724796",
+    "category": "bus_stop",
+    "name": "Jasenak (raskrsnica)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11128724796",
+     "osm/node/11128724797",
+     "osm/node/11337126174",
+     "osm/node/11337126175",
+     "osm/node/13435891283",
+     "osm/node/13435891327"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.233792,
+     44.616118
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11128735600",
+   "properties": {
+    "id": "osm/node/11128735600",
+    "category": "bus_stop",
+    "name": "Jasenak - Dom",
+    "source": "osm",
+    "sources": [
+     "osm/node/11128735600",
+     "osm/node/11128735601"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.251265,
+     44.611275
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132650681",
+   "properties": {
+    "id": "osm/node/11132650681",
+    "category": "bus_stop",
+    "name": "Čolakovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132650681",
+     "osm/node/11132650685"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.269408,
+     44.618524
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132650683",
+   "properties": {
+    "id": "osm/node/11132650683",
+    "category": "bus_stop",
+    "name": "Jasenak - Šumadija",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132650683"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.27952,
+     44.618413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132650684",
+   "properties": {
+    "id": "osm/node/11132650684",
+    "category": "bus_stop",
+    "name": "Trafo - Šumadija",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132650684"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.260807,
+     44.617318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132765020",
+   "properties": {
+    "id": "osm/node/11132765020",
+    "category": "bus_stop",
+    "name": "Jasenak - okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132765020",
+     "osm/node/11132765022",
+     "osm/node/13435891284"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.260377,
+     44.599878
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132765021",
+   "properties": {
+    "id": "osm/node/11132765021",
+    "category": "bus_stop",
+    "name": "Jasenak - reka",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132765021",
+     "osm/node/11132765023",
+     "osm/node/11337127579"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.253959,
+     44.602764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11132765024",
+   "properties": {
+    "id": "osm/node/11132765024",
+    "category": "bus_stop",
+    "name": "Jasenak (groblje)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11132765024",
+     "osm/node/11337145526"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.252229,
+     44.608198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11215436786",
+   "properties": {
+    "id": "osm/node/11215436786",
+    "category": "bus_stop",
+    "name": "Kupalište",
+    "source": "osm",
+    "sources": [
+     "osm/node/11215436786"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.212704,
+     44.658032
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11215436787",
+   "properties": {
+    "id": "osm/node/11215436787",
+    "category": "bus_stop",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/11215436787"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.213659,
+     44.657704
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11215436788",
+   "properties": {
+    "id": "osm/node/11215436788",
+    "category": "grocery",
+    "name": "Lidl",
+    "source": "osm",
+    "sources": [
+     "osm/node/11215436788",
+     "overture/1275e434-4b9b-42d2-8fa2-68ab3e8b91ec"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.214598,
+     44.657863
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11254820326",
+   "properties": {
+    "id": "osm/node/11254820326",
+    "category": "grocery",
+    "name": "Trlić",
+    "source": "osm",
+    "sources": [
+     "osm/node/11254820326",
+     "overture/af67da8a-ec39-44e4-b98c-30b160a90d43"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20198,
+     44.654629
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11268572103",
+   "properties": {
+    "id": "osm/node/11268572103",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/node/11268572103",
+     "osm/way/934732548"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.205119,
+     44.658285
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987761",
+   "properties": {
+    "id": "osm/node/11334987761",
+    "category": "bus_stop",
+    "name": "Mislođin - Dom",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987761",
+     "osm/node/11337028274"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.219421,
+     44.631698
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987762",
+   "properties": {
+    "id": "osm/node/11334987762",
+    "category": "bus_stop",
+    "name": "Mislođin - Bačevački put",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987762",
+     "osm/node/11337028273"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.215091,
+     44.636379
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987763",
+   "properties": {
+    "id": "osm/node/11334987763",
+    "category": "bus_stop",
+    "name": "Mislođin (vojska)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987763",
+     "osm/node/11337028272"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.218825,
+     44.640539
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987764",
+   "properties": {
+    "id": "osm/node/11334987764",
+    "category": "bus_stop",
+    "name": "Mislođin (ulaz)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987764",
+     "osm/node/11337028271"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.223779,
+     44.646106
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987765",
+   "properties": {
+    "id": "osm/node/11334987765",
+    "category": "bus_stop",
+    "name": "Mislođinski kanal",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987765",
+     "osm/node/11336859056"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.24404,
+     44.651445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11334987766",
+   "properties": {
+    "id": "osm/node/11334987766",
+    "category": "bus_stop",
+    "name": "Industrijska zona Barič",
+    "source": "osm",
+    "sources": [
+     "osm/node/11334987766",
+     "osm/node/11336859055"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.249342,
+     44.655284
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019443",
+   "properties": {
+    "id": "osm/node/11335019443",
+    "category": "bus_stop",
+    "name": "Jezero vis",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019443",
+     "osm/node/11337001445"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.248554,
+     44.624198
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019444",
+   "properties": {
+    "id": "osm/node/11335019444",
+    "category": "bus_stop",
+    "name": "Jezerski put",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019444",
+     "osm/node/11337044221"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.242712,
+     44.630831
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019445",
+   "properties": {
+    "id": "osm/node/11335019445",
+    "category": "bus_stop",
+    "name": "Voćnjak",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019445",
+     "osm/node/11337044220"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.237789,
+     44.634133
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019446",
+   "properties": {
+    "id": "osm/node/11335019446",
+    "category": "bus_stop",
+    "name": "Trafo",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019446",
+     "osm/node/11337044219"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.234009,
+     44.634445
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019447",
+   "properties": {
+    "id": "osm/node/11335019447",
+    "category": "bus_stop",
+    "name": "Kik",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019447",
+     "osm/node/11337044218"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.229688,
+     44.633228
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019448",
+   "properties": {
+    "id": "osm/node/11335019448",
+    "category": "bus_stop",
+    "name": "Groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019448",
+     "osm/node/11337028276"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.22621,
+     44.630475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11335019449",
+   "properties": {
+    "id": "osm/node/11335019449",
+    "category": "bus_stop",
+    "name": "Mislođinska",
+    "source": "osm",
+    "sources": [
+     "osm/node/11335019449",
+     "osm/node/11337028275"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.224064,
+     44.628652
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336809996",
+   "properties": {
+    "id": "osm/node/11336809996",
+    "category": "bus_stop",
+    "name": "Đurđević sokak",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336809996",
+     "osm/node/11337042544"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.265292,
+     44.602573
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336809997",
+   "properties": {
+    "id": "osm/node/11336809997",
+    "category": "bus_stop",
+    "name": "Deonice",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336809997",
+     "osm/node/11337098705"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.271026,
+     44.605251
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336809998",
+   "properties": {
+    "id": "osm/node/11336809998",
+    "category": "bus_stop",
+    "name": "Vukove njive",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336809998",
+     "osm/node/11337098706"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.276283,
+     44.606096
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336815905",
+   "properties": {
+    "id": "osm/node/11336815905",
+    "category": "bus_stop",
+    "name": "Aleksića kuća",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336815905",
+     "osm/node/11337093737"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.284588,
+     44.609261
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336815906",
+   "properties": {
+    "id": "osm/node/11336815906",
+    "category": "bus_stop",
+    "name": "Taraiš - Ulaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336815906",
+     "osm/node/11337093738",
+     "osm/node/13435892047"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.295556,
+     44.605383
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336815907",
+   "properties": {
+    "id": "osm/node/11336815907",
+    "category": "bus_stop",
+    "name": "Stara škola",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336815907",
+     "osm/node/11337093739"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.301058,
+     44.600703
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336815908",
+   "properties": {
+    "id": "osm/node/11336815908",
+    "category": "bus_stop",
+    "name": "Klupice",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336815908",
+     "osm/node/11337109000"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.296821,
+     44.596249
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336815909",
+   "properties": {
+    "id": "osm/node/11336815909",
+    "category": "bus_stop",
+    "name": "Rašića kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336815909",
+     "osm/node/11337109001",
+     "osm/node/13435885782"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.297134,
+     44.591472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336830712",
+   "properties": {
+    "id": "osm/node/11336830712",
+    "category": "bus_stop",
+    "name": "Male Gunjice",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336830712",
+     "osm/node/11337122219"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.342889,
+     44.601384
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336830713",
+   "properties": {
+    "id": "osm/node/11336830713",
+    "category": "bus_stop",
+    "name": "Jozića kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336830713",
+     "osm/node/11337122220"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.348284,
+     44.604808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336830714",
+   "properties": {
+    "id": "osm/node/11336830714",
+    "category": "bus_stop",
+    "name": "Vranić R",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336830714",
+     "osm/node/11337122221"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.355351,
+     44.607092
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336835224",
+   "properties": {
+    "id": "osm/node/11336835224",
+    "category": "bus_stop",
+    "name": "Baćevac R Ibarska",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336835224",
+     "osm/node/11337121503",
+     "osm/node/13435892218",
+     "osm/node/13435892228"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.359793,
+     44.610885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336838906",
+   "properties": {
+    "id": "osm/node/11336838906",
+    "category": "bus_stop",
+    "name": "Vranić centar",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336838906",
+     "osm/node/11337109002"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.30958,
+     44.594465
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336838907",
+   "properties": {
+    "id": "osm/node/11336838907",
+    "category": "bus_stop",
+    "name": "Đoinčevića kuće",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336838907",
+     "osm/node/11337122216"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.318253,
+     44.598085
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336838908",
+   "properties": {
+    "id": "osm/node/11336838908",
+    "category": "bus_stop",
+    "name": "Dom zdravlja",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336838908",
+     "osm/node/11337122217"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.324753,
+     44.600511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336838909",
+   "properties": {
+    "id": "osm/node/11336838909",
+    "category": "bus_stop",
+    "name": "Velike Gunjice",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336838909",
+     "osm/node/11337122218"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.332579,
+     44.599891
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336856467",
+   "properties": {
+    "id": "osm/node/11336856467",
+    "category": "bus_stop",
+    "name": "Meljak",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336856467",
+     "osm/node/13435890835"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.372314,
+     44.62511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11336856468",
+   "properties": {
+    "id": "osm/node/11336856468",
+    "category": "bus_stop",
+    "name": "Velika Moštanica (r)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11336856468"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.379859,
+     44.630669
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11337044713",
+   "properties": {
+    "id": "osm/node/11337044713",
+    "category": "bus_stop",
+    "name": "Velika Moštanica (r)",
+    "source": "osm",
+    "sources": [
+     "osm/node/11337044713"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.380966,
+     44.63179
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11337141984",
+   "properties": {
+    "id": "osm/node/11337141984",
+    "category": "bus_stop",
+    "name": "Senića kraj - Stevanovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/11337141984",
+     "osm/node/13435891120"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.242175,
+     44.607215
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11337141985",
+   "properties": {
+    "id": "osm/node/11337141985",
+    "category": "bus_stop",
+    "name": "Senića kraj - Nikolići",
+    "source": "osm",
+    "sources": [
+     "osm/node/11337141985",
+     "osm/node/13435891121"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.237408,
+     44.610715
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11337151425",
+   "properties": {
+    "id": "osm/node/11337151425",
+    "category": "bus_stop",
+    "name": "Mislođin - Jovanovac",
+    "source": "osm",
+    "sources": [
+     "osm/node/11337151425",
+     "osm/node/13435891208"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.223348,
+     44.614727
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11345231476",
+   "properties": {
+    "id": "osm/node/11345231476",
+    "category": "bus_stop",
+    "name": "Mislođin - Maričića potok",
+    "source": "osm",
+    "sources": [
+     "osm/node/11345231476",
+     "osm/node/11345231477"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.225387,
+     44.622413
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11345252430",
+   "properties": {
+    "id": "osm/node/11345252430",
+    "category": "bus_stop",
+    "name": "Draževac - Groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/11345252430",
+     "osm/node/13435891345"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.223105,
+     44.603474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11345252431",
+   "properties": {
+    "id": "osm/node/11345252431",
+    "category": "bus_stop",
+    "name": "Put za Veliko polje",
+    "source": "osm",
+    "sources": [
+     "osm/node/11345252431",
+     "osm/node/13435891341"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.223518,
+     44.59558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11345252432",
+   "properties": {
+    "id": "osm/node/11345252432",
+    "category": "bus_stop",
+    "name": "Draževac - Todorovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/11345252432",
+     "osm/node/13435891339"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.224354,
+     44.586247
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11928560218",
+   "properties": {
+    "id": "osm/node/11928560218",
+    "category": "grocery",
+    "name": "Favorit",
+    "source": "osm",
+    "sources": [
+     "osm/node/11928560218"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.196941,
+     44.657956
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11933979670",
+   "properties": {
+    "id": "osm/node/11933979670",
+    "category": "health",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/11933979670"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.199433,
+     44.654558
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/11933979671",
+   "properties": {
+    "id": "osm/node/11933979671",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/11933979671"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198146,
+     44.654633
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/12187800372",
+   "properties": {
+    "id": "osm/node/12187800372",
+    "category": "grocery",
+    "name": "Lukić",
+    "source": "osm",
+    "sources": [
+     "osm/node/12187800372"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.323719,
+     44.698402
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/12882819313",
+   "properties": {
+    "id": "osm/node/12882819313",
+    "category": "health",
+    "name": "Dr. Max",
+    "source": "osm",
+    "sources": [
+     "osm/node/12882819313",
+     "overture/a3ef2960-0f8b-45d2-8b9a-7c52da42d48b"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203221,
+     44.656586
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/12963848112",
+   "properties": {
+    "id": "osm/node/12963848112",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/node/12963848112"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.180064,
+     44.636963
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435885761",
+   "properties": {
+    "id": "osm/node/13435885761",
+    "category": "bus_stop",
+    "name": "Taraiš - Okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435885761",
+     "osm/node/13435891477",
+     "osm/node/13435891479",
+     "osm/node/13435891480",
+     "osm/node/13435892042"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.313808,
+     44.618174
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435885783",
+   "properties": {
+    "id": "osm/node/13435885783",
+    "category": "bus_stop",
+    "name": "Taraiš R",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435885783"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.296761,
+     44.591138
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435885788",
+   "properties": {
+    "id": "osm/node/13435885788",
+    "category": "bus_stop",
+    "name": "Kraljevića Marka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435885788",
+     "osm/node/13435891923"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.293449,
+     44.644231
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890803",
+   "properties": {
+    "id": "osm/node/13435890803",
+    "category": "bus_stop",
+    "name": "Rašića kraj - Prodavnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890803",
+     "osm/node/13435891020"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.281768,
+     44.586812
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890838",
+   "properties": {
+    "id": "osm/node/13435890838",
+    "category": "bus_stop",
+    "name": "OŠ „14. oktobra”",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890838",
+     "osm/node/13435890846"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.30249,
+     44.63808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890847",
+   "properties": {
+    "id": "osm/node/13435890847",
+    "category": "bus_stop",
+    "name": "13. oktobra",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890847",
+     "osm/node/13435890848"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.295839,
+     44.639443
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890858",
+   "properties": {
+    "id": "osm/node/13435890858",
+    "category": "bus_stop",
+    "name": "Žive Borjanovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890858",
+     "osm/node/13435890859"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.17626,
+     44.62889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890873",
+   "properties": {
+    "id": "osm/node/13435890873",
+    "category": "bus_stop",
+    "name": "Bude Davidovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890873",
+     "osm/node/13435890874"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.25696,
+     44.65102
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890875",
+   "properties": {
+    "id": "osm/node/13435890875",
+    "category": "bus_stop",
+    "name": "Nušićeva",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890875",
+     "osm/node/13435890876"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.255472,
+     44.647332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890877",
+   "properties": {
+    "id": "osm/node/13435890877",
+    "category": "bus_stop",
+    "name": "Janka Tešića (brdo)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890877",
+     "osm/node/13435890878"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.265406,
+     44.634642
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890900",
+   "properties": {
+    "id": "osm/node/13435890900",
+    "category": "bus_stop",
+    "name": "Draževac - Lazareva kuća",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890900",
+     "osm/node/13435890901"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.272467,
+     44.58577
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890923",
+   "properties": {
+    "id": "osm/node/13435890923",
+    "category": "bus_stop",
+    "name": "Veliko polje - R (Gornji kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890923",
+     "osm/node/13435891404"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.170467,
+     44.61947
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890942",
+   "properties": {
+    "id": "osm/node/13435890942",
+    "category": "bus_stop",
+    "name": "Baričkih boraca",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890942",
+     "osm/node/13435890943"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.254462,
+     44.645405
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890961",
+   "properties": {
+    "id": "osm/node/13435890961",
+    "category": "bus_stop",
+    "name": "TENT A (most)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890961",
+     "osm/node/13435890962"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.164071,
+     44.665879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890967",
+   "properties": {
+    "id": "osm/node/13435890967",
+    "category": "bus_stop",
+    "name": "Dalekovod",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890967",
+     "osm/node/13435890968"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.254941,
+     44.641093
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890969",
+   "properties": {
+    "id": "osm/node/13435890969",
+    "category": "bus_stop",
+    "name": "Sarajevska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890969",
+     "osm/node/13435890970"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.25864,
+     44.64009
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890971",
+   "properties": {
+    "id": "osm/node/13435890971",
+    "category": "bus_stop",
+    "name": "Janka Tešića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890971",
+     "osm/node/13435890972"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.25928,
+     44.63382
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890973",
+   "properties": {
+    "id": "osm/node/13435890973",
+    "category": "bus_stop",
+    "name": "Vite Radovića (Gornji kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890973",
+     "osm/node/13435890974"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.35184,
+     44.633068
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890975",
+   "properties": {
+    "id": "osm/node/13435890975",
+    "category": "bus_stop",
+    "name": "Vite Radovića (Srednji kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890975",
+     "osm/node/13435890976"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.354303,
+     44.630142
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890981",
+   "properties": {
+    "id": "osm/node/13435890981",
+    "category": "bus_stop",
+    "name": "TENT A (Izlaz za Mladost)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890981",
+     "osm/node/13435890982",
+     "osm/node/13435891071",
+     "osm/node/13435891072"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.159799,
+     44.666907
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890988",
+   "properties": {
+    "id": "osm/node/13435890988",
+    "category": "bus_stop",
+    "name": "Kolubarska - prilaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890988",
+     "osm/node/13435890989"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.26659,
+     44.63848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890990",
+   "properties": {
+    "id": "osm/node/13435890990",
+    "category": "bus_stop",
+    "name": "Trafo",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890990",
+     "osm/node/13435890991",
+     "osm/node/13435891065",
+     "osm/node/13435891066"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.266251,
+     44.641559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890992",
+   "properties": {
+    "id": "osm/node/13435890992",
+    "category": "bus_stop",
+    "name": "Groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890992",
+     "osm/node/13435890993"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.274098,
+     44.64074
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435890994",
+   "properties": {
+    "id": "osm/node/13435890994",
+    "category": "bus_stop",
+    "name": "Grobljanska 1",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435890994",
+     "osm/node/13435890995"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.278094,
+     44.642559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891015",
+   "properties": {
+    "id": "osm/node/13435891015",
+    "category": "bus_stop",
+    "name": "6. vojvođanske brigade",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891015",
+     "osm/node/13435891016"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.275763,
+     44.646646
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891031",
+   "properties": {
+    "id": "osm/node/13435891031",
+    "category": "bus_stop",
+    "name": "Zvečka - Čivija",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891031",
+     "osm/node/13435891032"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.179157,
+     44.628675
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891033",
+   "properties": {
+    "id": "osm/node/13435891033",
+    "category": "bus_stop",
+    "name": "Crna tačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891033"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19062,
+     44.653077
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891034",
+   "properties": {
+    "id": "osm/node/13435891034",
+    "category": "bus_stop",
+    "name": "Crna tačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891034"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.187304,
+     44.653336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891035",
+   "properties": {
+    "id": "osm/node/13435891035",
+    "category": "bus_stop",
+    "name": "Grobljanska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891035",
+     "osm/node/13435891038"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.280263,
+     44.64494
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891036",
+   "properties": {
+    "id": "osm/node/13435891036",
+    "category": "bus_stop",
+    "name": "Cveja puškara",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891036",
+     "osm/node/13435891037",
+     "osm/node/13435891254",
+     "osm/node/13435892752"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.182228,
+     44.635314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891039",
+   "properties": {
+    "id": "osm/node/13435891039",
+    "category": "bus_stop",
+    "name": "Filipovića kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891039",
+     "osm/node/13435891040"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.186018,
+     44.64515
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891043",
+   "properties": {
+    "id": "osm/node/13435891043",
+    "category": "bus_stop",
+    "name": "Veliko polje (Stepići - Novi put)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891043",
+     "osm/node/13435891096"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.174398,
+     44.606972
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891050",
+   "properties": {
+    "id": "osm/node/13435891050",
+    "category": "bus_stop",
+    "name": "Urovci - Raskrsnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891050",
+     "osm/node/13435891051"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.151823,
+     44.671953
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891052",
+   "properties": {
+    "id": "osm/node/13435891052",
+    "category": "bus_stop",
+    "name": "Uljarice",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891052",
+     "osm/node/13435891053"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.178895,
+     44.667315
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891067",
+   "properties": {
+    "id": "osm/node/13435891067",
+    "category": "bus_stop",
+    "name": "Trafo stanica 69",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891067",
+     "osm/node/13435891068"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198032,
+     44.642982
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891082",
+   "properties": {
+    "id": "osm/node/13435891082",
+    "category": "bus_stop",
+    "name": "Stubline - Magacin",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891082",
+     "osm/node/13435891084"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.161633,
+     44.613608
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891085",
+   "properties": {
+    "id": "osm/node/13435891085",
+    "category": "bus_stop",
+    "name": "Stubline - Ekonomija",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891085"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.152335,
+     44.580263
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891089",
+   "properties": {
+    "id": "osm/node/13435891089",
+    "category": "bus_stop",
+    "name": "Put za groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891089",
+     "osm/node/13435891154",
+     "osm/node/13435891155"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.271644,
+     44.637985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891090",
+   "properties": {
+    "id": "osm/node/13435891090",
+    "category": "bus_stop",
+    "name": "Stočna pijaca",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891090"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.191374,
+     44.649686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891098",
+   "properties": {
+    "id": "osm/node/13435891098",
+    "category": "bus_stop",
+    "name": "Stara okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891098",
+     "osm/node/13435891099"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.163127,
+     44.625917
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891100",
+   "properties": {
+    "id": "osm/node/13435891100",
+    "category": "bus_stop",
+    "name": "Veliko polje (Trafo-Novi put)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891100",
+     "osm/node/13435891388"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.178512,
+     44.611582
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891105",
+   "properties": {
+    "id": "osm/node/13435891105",
+    "category": "bus_stop",
+    "name": "Drenjanski kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891105",
+     "osm/node/13435891106"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.311263,
+     44.649232
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891110",
+   "properties": {
+    "id": "osm/node/13435891110",
+    "category": "bus_stop",
+    "name": "Moštanička (izlaz)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891110",
+     "osm/node/13435891159"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.31356,
+     44.65044
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891124",
+   "properties": {
+    "id": "osm/node/13435891124",
+    "category": "bus_stop",
+    "name": "Ustanička",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891124",
+     "osm/node/13435891126"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.305334,
+     44.648289
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891125",
+   "properties": {
+    "id": "osm/node/13435891125",
+    "category": "bus_stop",
+    "name": "Naselje Sava",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891125"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.194514,
+     44.67109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891127",
+   "properties": {
+    "id": "osm/node/13435891127",
+    "category": "bus_stop",
+    "name": "Dumitorska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891127",
+     "osm/node/13435891128"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.299263,
+     44.64909
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891133",
+   "properties": {
+    "id": "osm/node/13435891133",
+    "category": "bus_stop",
+    "name": "Rojkovac",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891133",
+     "osm/node/13435891134"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19742,
+     44.667488
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891136",
+   "properties": {
+    "id": "osm/node/13435891136",
+    "category": "bus_stop",
+    "name": "Moštanička",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891136",
+     "osm/node/13435891140"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.290192,
+     44.646829
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891143",
+   "properties": {
+    "id": "osm/node/13435891143",
+    "category": "bus_stop",
+    "name": "Zabrežje - Rasadnik",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891143",
+     "osm/node/13435891144"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203247,
+     44.668296
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891147",
+   "properties": {
+    "id": "osm/node/13435891147",
+    "category": "bus_stop",
+    "name": "Zabrežje - Rajina prodavnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891147",
+     "osm/node/13435891148"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.210195,
+     44.682882
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891152",
+   "properties": {
+    "id": "osm/node/13435891152",
+    "category": "bus_stop",
+    "name": "Put uz brdo",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891152",
+     "osm/node/13435891153"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.296732,
+     44.634768
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891158",
+   "properties": {
+    "id": "osm/node/13435891158",
+    "category": "bus_stop",
+    "name": "Zvečka - Piroćanci",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891158",
+     "osm/node/13435891161"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.173227,
+     44.654511
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891169",
+   "properties": {
+    "id": "osm/node/13435891169",
+    "category": "bus_stop",
+    "name": "Pavići srednji kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891169",
+     "osm/node/13435891170"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.163225,
+     44.614475
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891173",
+   "properties": {
+    "id": "osm/node/13435891173",
+    "category": "bus_stop",
+    "name": "O.Š. Posavski partizani",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891173",
+     "osm/node/13435891174"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203675,
+     44.662793
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891181",
+   "properties": {
+    "id": "osm/node/13435891181",
+    "category": "bus_stop",
+    "name": "Predajnik",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891181",
+     "osm/node/13435891188"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.284481,
+     44.647636
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891192",
+   "properties": {
+    "id": "osm/node/13435891192",
+    "category": "bus_stop",
+    "name": "Cara Lazara",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891192",
+     "osm/node/13435891193"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.189174,
+     44.64808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891194",
+   "properties": {
+    "id": "osm/node/13435891194",
+    "category": "bus_stop",
+    "name": "Vinogradska (ulaz)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891194",
+     "osm/node/13435891196"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.279169,
+     44.647229
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891195",
+   "properties": {
+    "id": "osm/node/13435891195",
+    "category": "bus_stop",
+    "name": "Zvečka - nadvožnjak",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891195",
+     "osm/node/13435891197"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.161093,
+     44.6534
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891204",
+   "properties": {
+    "id": "osm/node/13435891204",
+    "category": "bus_stop",
+    "name": "Beogradska (izlaz)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891204",
+     "osm/node/13435891209"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.27356,
+     44.64895
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891211",
+   "properties": {
+    "id": "osm/node/13435891211",
+    "category": "bus_stop",
+    "name": "Dragorada Dragojevića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891211",
+     "osm/node/13435891235"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.269439,
+     44.649674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891221",
+   "properties": {
+    "id": "osm/node/13435891221",
+    "category": "bus_stop",
+    "name": "Mala Moštanica - pošta",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891221",
+     "osm/node/13435891222"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.3031,
+     44.64649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891223",
+   "properties": {
+    "id": "osm/node/13435891223",
+    "category": "bus_stop",
+    "name": "Mala Moštanica - okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891223",
+     "osm/node/13435891224"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.308516,
+     44.637811
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891238",
+   "properties": {
+    "id": "osm/node/13435891238",
+    "category": "bus_stop",
+    "name": "Veliko polje - prodavnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891238",
+     "osm/node/13435891356"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.176042,
+     44.613267
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891246",
+   "properties": {
+    "id": "osm/node/13435891246",
+    "category": "bus_stop",
+    "name": "Jasenak - Škola",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891246",
+     "osm/node/13435891247"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.251018,
+     44.616086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891253",
+   "properties": {
+    "id": "osm/node/13435891253",
+    "category": "bus_stop",
+    "name": "Vuka Karadžića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891253",
+     "osm/node/13435891262"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.26575,
+     44.650354
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891265",
+   "properties": {
+    "id": "osm/node/13435891265",
+    "category": "bus_stop",
+    "name": "Kružni put 22",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891265"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19407,
+     44.64214
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891266",
+   "properties": {
+    "id": "osm/node/13435891266",
+    "category": "bus_stop",
+    "name": "Veverički kraj (Novo groblje)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891266",
+     "osm/node/13435891282"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.243842,
+     44.589003
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891267",
+   "properties": {
+    "id": "osm/node/13435891267",
+    "category": "bus_stop",
+    "name": "Groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891267",
+     "osm/node/13435891268"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198575,
+     44.664649
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891272",
+   "properties": {
+    "id": "osm/node/13435891272",
+    "category": "bus_stop",
+    "name": "Karaula",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891272",
+     "osm/node/13435891273"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.278332,
+     44.633756
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891278",
+   "properties": {
+    "id": "osm/node/13435891278",
+    "category": "bus_stop",
+    "name": "Zvečka - Jasen",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891278",
+     "osm/node/13435891279"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.16134,
+     44.646478
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891281",
+   "properties": {
+    "id": "osm/node/13435891281",
+    "category": "bus_stop",
+    "name": "Biblioteka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891281"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203619,
+     44.654331
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891287",
+   "properties": {
+    "id": "osm/node/13435891287",
+    "category": "bus_stop",
+    "name": "Stubline - Janoševa kafana",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891287",
+     "osm/node/13435891288"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.153178,
+     44.607356
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891293",
+   "properties": {
+    "id": "osm/node/13435891293",
+    "category": "bus_stop",
+    "name": "Zvečka - Isailovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891293",
+     "osm/node/13435891294"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.15174,
+     44.650575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891295",
+   "properties": {
+    "id": "osm/node/13435891295",
+    "category": "bus_stop",
+    "name": "Igralište",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891295",
+     "osm/node/13435891296"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.303448,
+     44.636276
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891297",
+   "properties": {
+    "id": "osm/node/13435891297",
+    "category": "bus_stop",
+    "name": "Zvečka poljica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891297",
+     "osm/node/13435892753"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.173012,
+     44.639097
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891299",
+   "properties": {
+    "id": "osm/node/13435891299",
+    "category": "bus_stop",
+    "name": "Zvečka - rampa",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891299",
+     "osm/node/13435891300"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.174348,
+     44.623201
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891301",
+   "properties": {
+    "id": "osm/node/13435891301",
+    "category": "bus_stop",
+    "name": "Zvečka - nova okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891301",
+     "osm/node/13435891378"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.155652,
+     44.623997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891302",
+   "properties": {
+    "id": "osm/node/13435891302",
+    "category": "bus_stop",
+    "name": "Groblje",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891302",
+     "osm/node/13435891303"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.24658,
+     44.59109
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891304",
+   "properties": {
+    "id": "osm/node/13435891304",
+    "category": "bus_stop",
+    "name": "Zvečka - dom",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891304",
+     "osm/node/13435891305"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.165539,
+     44.638889
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891306",
+   "properties": {
+    "id": "osm/node/13435891306",
+    "category": "bus_stop",
+    "name": "Raskršće",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891306",
+     "osm/node/13435891321"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.250972,
+     44.59394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891307",
+   "properties": {
+    "id": "osm/node/13435891307",
+    "category": "bus_stop",
+    "name": "Zabrežje - pošta",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891307",
+     "osm/node/13435891308"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202097,
+     44.682728
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891309",
+   "properties": {
+    "id": "osm/node/13435891309",
+    "category": "bus_stop",
+    "name": "Zabrežje - okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891309",
+     "osm/node/13435891310"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.218028,
+     44.681808
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891312",
+   "properties": {
+    "id": "osm/node/13435891312",
+    "category": "bus_stop",
+    "name": "TENT A (plato okretnica)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891312"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.16145,
+     44.6707
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891316",
+   "properties": {
+    "id": "osm/node/13435891316",
+    "category": "bus_stop",
+    "name": "Elektrodistribucija - Strela",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891316",
+     "osm/node/13435891317"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197767,
+     44.6472
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891346",
+   "properties": {
+    "id": "osm/node/13435891346",
+    "category": "bus_stop",
+    "name": "Nemanjina",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891346",
+     "osm/node/13435891347"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.203165,
+     44.660975
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891350",
+   "properties": {
+    "id": "osm/node/13435891350",
+    "category": "bus_stop",
+    "name": "GO Obrenovac",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891350"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.200269,
+     44.654986
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891351",
+   "properties": {
+    "id": "osm/node/13435891351",
+    "category": "bus_stop",
+    "name": "Veliko polje (Izlaz na srednji kraj-Novi put)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891351",
+     "osm/node/13435891389"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.171346,
+     44.604544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891357",
+   "properties": {
+    "id": "osm/node/13435891357",
+    "category": "bus_stop",
+    "name": "Veliko polje (Okretnica - Gornji kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891357"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.184047,
+     44.610014
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891359",
+   "properties": {
+    "id": "osm/node/13435891359",
+    "category": "bus_stop",
+    "name": "Gimnazija",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891359"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.199593,
+     44.652556
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891361",
+   "properties": {
+    "id": "osm/node/13435891361",
+    "category": "bus_stop",
+    "name": "Kasarna",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891361",
+     "osm/node/13435891362"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18589,
+     44.668559
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891364",
+   "properties": {
+    "id": "osm/node/13435891364",
+    "category": "bus_stop",
+    "name": "Gaj",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891364",
+     "osm/node/13435891365",
+     "osm/node/13435891697"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.193849,
+     44.666605
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891382",
+   "properties": {
+    "id": "osm/node/13435891382",
+    "category": "bus_stop",
+    "name": "Vojska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891382",
+     "osm/node/13435891383"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.263463,
+     44.64713
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891390",
+   "properties": {
+    "id": "osm/node/13435891390",
+    "category": "bus_stop",
+    "name": "Veliko polje - Živinarska farma",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891390",
+     "osm/node/13435891391"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.172942,
+     44.582985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891392",
+   "properties": {
+    "id": "osm/node/13435891392",
+    "category": "bus_stop",
+    "name": "Veliko polje - Stepići srednji kraj",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891392",
+     "osm/node/13435891393"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.173888,
+     44.602002
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891394",
+   "properties": {
+    "id": "osm/node/13435891394",
+    "category": "bus_stop",
+    "name": "Veliko polje - Stara pruga",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891394",
+     "osm/node/13435891395"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.167648,
+     44.609257
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891396",
+   "properties": {
+    "id": "osm/node/13435891396",
+    "category": "bus_stop",
+    "name": "Veliko polje - Stanobara",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891396",
+     "osm/node/13435891397"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.178868,
+     44.589362
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891400",
+   "properties": {
+    "id": "osm/node/13435891400",
+    "category": "bus_stop",
+    "name": "Veliko polje - Igralište",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891400",
+     "osm/node/13435891401"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.175765,
+     44.594898
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891422",
+   "properties": {
+    "id": "osm/node/13435891422",
+    "category": "bus_stop",
+    "name": "Boškovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891422"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198375,
+     44.640172
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891423",
+   "properties": {
+    "id": "osm/node/13435891423",
+    "category": "bus_stop",
+    "name": "Boškovići",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891423"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.192358,
+     44.639367
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891424",
+   "properties": {
+    "id": "osm/node/13435891424",
+    "category": "bus_stop",
+    "name": "Zabrežje - Bora Marković",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891424",
+     "osm/node/13435891425"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202418,
+     44.678885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891426",
+   "properties": {
+    "id": "osm/node/13435891426",
+    "category": "bus_stop",
+    "name": "Bora Kečić",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891426",
+     "osm/node/13435891427"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.194998,
+     44.651192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891428",
+   "properties": {
+    "id": "osm/node/13435891428",
+    "category": "bus_stop",
+    "name": "Belo polje - Okretnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891428"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.196615,
+     44.638116
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891429",
+   "properties": {
+    "id": "osm/node/13435891429",
+    "category": "bus_stop",
+    "name": "Vašarište",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891429",
+     "osm/node/13435891430"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20846,
+     44.65271
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891431",
+   "properties": {
+    "id": "osm/node/13435891431",
+    "category": "bus_stop",
+    "name": "Barake",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891431",
+     "osm/node/13435891432"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.171435,
+     44.666575
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891444",
+   "properties": {
+    "id": "osm/node/13435891444",
+    "category": "bus_stop",
+    "name": "Zabrežje - Asfaltna baza",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891444",
+     "osm/node/13435891445"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202679,
+     44.675317
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891456",
+   "properties": {
+    "id": "osm/node/13435891456",
+    "category": "bus_stop",
+    "name": "Omladinskih brigada",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891456",
+     "osm/node/13435891457"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.262878,
+     44.632259
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891475",
+   "properties": {
+    "id": "osm/node/13435891475",
+    "category": "bus_stop",
+    "name": "Radnička",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891475",
+     "osm/node/13435891476"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.300351,
+     44.614188
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891478",
+   "properties": {
+    "id": "osm/node/13435891478",
+    "category": "bus_stop",
+    "name": "Lazića kuće",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891478"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.307023,
+     44.616353
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891481",
+   "properties": {
+    "id": "osm/node/13435891481",
+    "category": "bus_stop",
+    "name": "Zvezda",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891481",
+     "osm/node/13435891482"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.330675,
+     44.629738
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891483",
+   "properties": {
+    "id": "osm/node/13435891483",
+    "category": "bus_stop",
+    "name": "Meljački Taraiš",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891483",
+     "osm/node/13435891484"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.34549,
+     44.633086
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891487",
+   "properties": {
+    "id": "osm/node/13435891487",
+    "category": "bus_stop",
+    "name": "Anište",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891487",
+     "osm/node/13435891488"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.241602,
+     44.584491
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891490",
+   "properties": {
+    "id": "osm/node/13435891490",
+    "category": "bus_stop",
+    "name": "Đurđević šor",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891490",
+     "osm/node/13435891491"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.254656,
+     44.59621
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891492",
+   "properties": {
+    "id": "osm/node/13435891492",
+    "category": "bus_stop",
+    "name": "Šib",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891492",
+     "osm/node/13435891493"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.253376,
+     44.630089
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891498",
+   "properties": {
+    "id": "osm/node/13435891498",
+    "category": "bus_stop",
+    "name": "Braće Mitrović",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891498",
+     "osm/node/13435891499"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.282147,
+     44.607663
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891500",
+   "properties": {
+    "id": "osm/node/13435891500",
+    "category": "bus_stop",
+    "name": "Vinski put",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891500",
+     "osm/node/13435891501"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.286417,
+     44.609778
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891502",
+   "properties": {
+    "id": "osm/node/13435891502",
+    "category": "bus_stop",
+    "name": "Vite Radovića (Donji kraj)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891502",
+     "osm/node/13435891510"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.355662,
+     44.627525
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891503",
+   "properties": {
+    "id": "osm/node/13435891503",
+    "category": "bus_stop",
+    "name": "Kupinačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891503",
+     "osm/node/13435891522"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19965,
+     44.65885
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891504",
+   "properties": {
+    "id": "osm/node/13435891504",
+    "category": "bus_stop",
+    "name": "Branislava Nušića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891504",
+     "osm/node/13435891505"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19523,
+     44.65819
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891511",
+   "properties": {
+    "id": "osm/node/13435891511",
+    "category": "bus_stop",
+    "name": "Milene Pavlović Barili",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891511",
+     "osm/node/13435891512"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.35867,
+     44.62401
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891513",
+   "properties": {
+    "id": "osm/node/13435891513",
+    "category": "bus_stop",
+    "name": "Mila Vukovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891513",
+     "osm/node/13435891514"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.361824,
+     44.622397
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891515",
+   "properties": {
+    "id": "osm/node/13435891515",
+    "category": "bus_stop",
+    "name": "Škola",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891515",
+     "osm/node/13435891516"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.367707,
+     44.622474
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891524",
+   "properties": {
+    "id": "osm/node/13435891524",
+    "category": "bus_stop",
+    "name": "Žive Borjanovića (izlaz)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891524",
+     "osm/node/13435891525"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.1748,
+     44.62544
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891526",
+   "properties": {
+    "id": "osm/node/13435891526",
+    "category": "bus_stop",
+    "name": "Matije Gupca",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891526",
+     "osm/node/13435891527"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.17816,
+     44.6332
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891528",
+   "properties": {
+    "id": "osm/node/13435891528",
+    "category": "bus_stop",
+    "name": "Solunskog fronta",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891528",
+     "osm/node/13435891529"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18014,
+     44.63773
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891530",
+   "properties": {
+    "id": "osm/node/13435891530",
+    "category": "bus_stop",
+    "name": "Slobodana Tankosića",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891530",
+     "osm/node/13435891531"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18159,
+     44.64107
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891532",
+   "properties": {
+    "id": "osm/node/13435891532",
+    "category": "bus_stop",
+    "name": "Momčila Kalajdžića Muje",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891532",
+     "osm/node/13435891533"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18322,
+     44.64387
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891534",
+   "properties": {
+    "id": "osm/node/13435891534",
+    "category": "bus_stop",
+    "name": "Vidovdanska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891534",
+     "osm/node/13435891535"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18567,
+     44.64641
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891536",
+   "properties": {
+    "id": "osm/node/13435891536",
+    "category": "bus_stop",
+    "name": "Vrtić",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891536",
+     "osm/node/13435891537"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.18888,
+     44.64985
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435891551",
+   "properties": {
+    "id": "osm/node/13435891551",
+    "category": "bus_stop",
+    "name": "Trafo - Šumadija",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435891551"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.26301,
+     44.61807
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892019",
+   "properties": {
+    "id": "osm/node/13435892019",
+    "category": "bus_stop",
+    "name": "Šumadinka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892019",
+     "osm/node/13435892020"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.350057,
+     44.594152
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892025",
+   "properties": {
+    "id": "osm/node/13435892025",
+    "category": "bus_stop",
+    "name": "Šiljakovac R",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892025",
+     "osm/node/13435892026",
+     "osm/node/13435892028",
+     "osm/node/13435892029"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.330689,
+     44.581781
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892040",
+   "properties": {
+    "id": "osm/node/13435892040",
+    "category": "bus_stop",
+    "name": "Taraiš - Prodavnica",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892040",
+     "osm/node/13435892041"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.305908,
+     44.610395
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892043",
+   "properties": {
+    "id": "osm/node/13435892043",
+    "category": "bus_stop",
+    "name": "Taraiš - Brdo",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892043",
+     "osm/node/13435892044"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.31002,
+     44.613497
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892048",
+   "properties": {
+    "id": "osm/node/13435892048",
+    "category": "bus_stop",
+    "name": "Taraiš - Obrenovačka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892048",
+     "osm/node/13435892049"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.302231,
+     44.608563
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892081",
+   "properties": {
+    "id": "osm/node/13435892081",
+    "category": "bus_stop",
+    "name": "Žuto brdo",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892081",
+     "osm/node/13435892082"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.28911,
+     44.60753
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892093",
+   "properties": {
+    "id": "osm/node/13435892093",
+    "category": "bus_stop",
+    "name": "Rašića kraj - Ulaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892093",
+     "osm/node/13435892094"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.302568,
+     44.592817
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892164",
+   "properties": {
+    "id": "osm/node/13435892164",
+    "category": "bus_stop",
+    "name": "Guncati - Reka",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892164",
+     "osm/node/13435892165"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.396783,
+     44.592745
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892186",
+   "properties": {
+    "id": "osm/node/13435892186",
+    "category": "bus_stop",
+    "name": "Radodvana Patelića Pure",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892186"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.378328,
+     44.584295
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892187",
+   "properties": {
+    "id": "osm/node/13435892187",
+    "category": "bus_stop",
+    "name": "Dragutina Jovanović - Karla",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892187"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.375214,
+     44.581804
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892215",
+   "properties": {
+    "id": "osm/node/13435892215",
+    "category": "bus_stop",
+    "name": "Baćevac dom",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892215",
+     "osm/node/13435892239",
+     "osm/node/13435892240"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.375012,
+     44.58531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892226",
+   "properties": {
+    "id": "osm/node/13435892226",
+    "category": "bus_stop",
+    "name": "Baćevac R",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892226",
+     "osm/node/13435892227"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.382714,
+     44.584877
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892229",
+   "properties": {
+    "id": "osm/node/13435892229",
+    "category": "bus_stop",
+    "name": "Baćevac - Izlaz",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892229",
+     "osm/node/13435892230"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.367667,
+     44.606923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892231",
+   "properties": {
+    "id": "osm/node/13435892231",
+    "category": "bus_stop",
+    "name": "Baćevac - Crkva",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892231",
+     "osm/node/13435892232"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.386219,
+     44.586913
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892233",
+   "properties": {
+    "id": "osm/node/13435892233",
+    "category": "bus_stop",
+    "name": "Baćevac - Skojevska",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892233",
+     "osm/node/13435892234"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.373605,
+     44.594121
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892235",
+   "properties": {
+    "id": "osm/node/13435892235",
+    "category": "bus_stop",
+    "name": "Baćevac - Igralište",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892235",
+     "osm/node/13435892236"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.370615,
+     44.597856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892237",
+   "properties": {
+    "id": "osm/node/13435892237",
+    "category": "bus_stop",
+    "name": "Baćevac - Ekonomija",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892237",
+     "osm/node/13435892238"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.375032,
+     44.590149
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892709",
+   "properties": {
+    "id": "osm/node/13435892709",
+    "category": "bus_stop",
+    "name": "Barič (Ambulanta)",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892709"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.25944,
+     44.654686
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892729",
+   "properties": {
+    "id": "osm/node/13435892729",
+    "category": "bus_stop",
+    "name": "Obrenovac - 14. oktobar",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892729",
+     "osm/node/13435892730"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.1829,
+     44.653568
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13435892731",
+   "properties": {
+    "id": "osm/node/13435892731",
+    "category": "bus_stop",
+    "name": "Zvečka - Lipa",
+    "source": "osm",
+    "sources": [
+     "osm/node/13435892731",
+     "osm/node/13435892732"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.166364,
+     44.632018
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13659503600",
+   "properties": {
+    "id": "osm/node/13659503600",
+    "category": "health",
+    "name": "Galen farm",
+    "source": "osm",
+    "sources": [
+     "osm/node/13659503600"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.213219,
+     44.658273
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13659508506",
+   "properties": {
+    "id": "osm/node/13659508506",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/node/13659508506"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.194685,
+     44.669796
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13775374938",
+   "properties": {
+    "id": "osm/node/13775374938",
+    "category": "health",
+    "name": "Dr. Max",
+    "source": "osm",
+    "sources": [
+     "osm/node/13775374938",
+     "overture/ea4a1934-eb62-4e98-8499-8f28647a3330"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197471,
+     44.651832
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13785604708",
+   "properties": {
+    "id": "osm/node/13785604708",
+    "category": "grocery",
+    "name": "Go-Go Market",
+    "source": "osm",
+    "sources": [
+     "osm/node/13785604708"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.26088,
+     44.651769
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13843628782",
+   "properties": {
+    "id": "osm/node/13843628782",
+    "category": "health",
+    "name": "Vivamedic",
+    "source": "osm",
+    "sources": [
+     "osm/node/13843628782",
+     "overture/f7dbbf5c-323a-450e-a089-a08ad5f42a05"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.195925,
+     44.650154
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13866264464",
+   "properties": {
+    "id": "osm/node/13866264464",
+    "category": "health",
+    "name": "Galen farm",
+    "source": "osm",
+    "sources": [
+     "osm/node/13866264464"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381968,
+     44.687722
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13925871487",
+   "properties": {
+    "id": "osm/node/13925871487",
+    "category": "health",
+    "name": "Benu",
+    "source": "osm",
+    "sources": [
+     "osm/node/13925871487"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.309523,
+     44.594567
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13925871498",
+   "properties": {
+    "id": "osm/node/13925871498",
+    "category": "grocery",
+    "name": "Argos",
+    "source": "osm",
+    "sources": [
+     "osm/node/13925871498"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.30843,
+     44.594144
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13953577022",
+   "properties": {
+    "id": "osm/node/13953577022",
+    "category": "grocery",
+    "name": "Gomex",
+    "source": "osm",
+    "sources": [
+     "osm/node/13953577022",
+     "overture/fbd089e8-93e8-423e-ba53-233a32a5e8cc"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.201019,
+     44.653829
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13969991190",
+   "properties": {
+    "id": "osm/node/13969991190",
+    "category": "grocery",
+    "name": "Tonči Plus 1",
+    "source": "osm",
+    "sources": [
+     "osm/node/13969991190"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198277,
+     44.65338
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13972034664",
+   "properties": {
+    "id": "osm/node/13972034664",
+    "category": "health",
+    "name": "Benu",
+    "source": "osm",
+    "sources": [
+     "osm/node/13972034664"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.199569,
+     44.654192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13972034703",
+   "properties": {
+    "id": "osm/node/13972034703",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/node/13972034703"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.189558,
+     44.649452
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13972034799",
+   "properties": {
+    "id": "osm/node/13972034799",
+    "category": "health",
+    "name": "Matić",
+    "source": "osm",
+    "sources": [
+     "osm/node/13972034799",
+     "overture/d03b32c8-064d-4d97-acd7-b691ef7a7839"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.204214,
+     44.660467
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13972108964",
+   "properties": {
+    "id": "osm/node/13972108964",
+    "category": "grocery",
+    "name": "Svetofot",
+    "source": "osm",
+    "sources": [
+     "osm/node/13972108964"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.204734,
+     44.669733
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13972108988",
+   "properties": {
+    "id": "osm/node/13972108988",
+    "category": "health",
+    "name": "Benu",
+    "source": "osm",
+    "sources": [
+     "osm/node/13972108988",
+     "overture/411e0109-10ff-4245-84e6-c6e7250c3813"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.204106,
+     44.655763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/13998336286",
+   "properties": {
+    "id": "osm/node/13998336286",
+    "category": "health",
+    "name": "Benu",
+    "source": "osm",
+    "sources": [
+     "osm/node/13998336286"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.389921,
+     44.677394
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/node/14291114341",
+   "properties": {
+    "id": "osm/node/14291114341",
+    "category": "bus_stop",
+    "name": "Dragiše Stojadinovića",
+    "source": "osm",
+    "sources": [
+     "osm/node/14291114341",
+     "osm/node/14444240206"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.284423,
+     44.633446
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/284273048",
+   "properties": {
+    "id": "osm/way/284273048",
+    "category": "grocery",
+    "name": "NS Bomi",
+    "source": "osm",
+    "sources": [
+     "osm/way/284273048",
+     "overture/e6d73a97-340d-4832-86d2-03cd197cd9dc"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.190776,
+     44.648736
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/299816108",
+   "properties": {
+    "id": "osm/way/299816108",
+    "category": "grocery",
+    "name": "Aman Plus",
+    "source": "osm",
+    "sources": [
+     "osm/way/299816108",
+     "overture/f04f47c6-97a8-476b-9c77-2ae85069136d"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.184675,
+     44.652612
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/416432028",
+   "properties": {
+    "id": "osm/way/416432028",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/way/416432028"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381601,
+     44.692501
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/416906611",
+   "properties": {
+    "id": "osm/way/416906611",
+    "category": "mesna_zajednica",
+    "name": "Mesna zajednica „Sremčica”",
+    "source": "osm",
+    "sources": [
+     "osm/way/416906611"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.391506,
+     44.677246
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/417403175",
+   "properties": {
+    "id": "osm/way/417403175",
+    "category": "church",
+    "name": "Crkva Svete Trojice",
+    "source": "osm",
+    "sources": [
+     "osm/way/417403175",
+     "overture/573ed43c-4ad7-46f7-9cc1-f932219ad92e",
+     "overture/e2477200-f128-4119-b1ad-8fb857b516eb"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.386678,
+     44.676571
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/436177208",
+   "properties": {
+    "id": "osm/way/436177208",
+    "category": "church",
+    "name": "crkva Svetog Hrristofora",
+    "source": "osm",
+    "sources": [
+     "osm/way/436177208"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.240287,
+     44.641661
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/460031122",
+   "properties": {
+    "id": "osm/way/460031122",
+    "category": "church",
+    "name": "Crkva Silaska Svetog Duha na apostole",
+    "source": "osm",
+    "sources": [
+     "osm/way/460031122",
+     "overture/4fde39bb-52f1-4c79-8b67-4f6d0a04eae0",
+     "overture/04f94a36-e034-4ad4-8bfd-12e406a6f014",
+     "overture/815da12d-d815-4c99-86c1-e302468f65c1"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.207382,
+     44.656202
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/461111746",
+   "properties": {
+    "id": "osm/way/461111746",
+    "category": "health",
+    "name": "Dom zdravlja Vranić",
+    "source": "osm",
+    "sources": [
+     "osm/way/461111746"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.324501,
+     44.600652
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/485656266",
+   "properties": {
+    "id": "osm/way/485656266",
+    "category": "church",
+    "name": "Crkva Svete Trojice",
+    "source": "osm",
+    "sources": [
+     "osm/way/485656266"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.384464,
+     44.586376
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/491811825",
+   "properties": {
+    "id": "osm/way/491811825",
+    "category": "dom_kulture",
+    "name": "Дом културе Гунцати",
+    "source": "osm",
+    "sources": [
+     "osm/way/491811825"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.399915,
+     44.599826
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/653571685",
+   "properties": {
+    "id": "osm/way/653571685",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/way/653571685",
+     "overture/8156df86-3dc2-48e0-9c77-efbbb03faa2e"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20434,
+     44.660709
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/675782864",
+   "properties": {
+    "id": "osm/way/675782864",
+    "category": "grocery",
+    "name": "Maxi",
+    "source": "osm",
+    "sources": [
+     "osm/way/675782864"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.353595,
+     44.665651
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030652",
+   "properties": {
+    "id": "osm/way/680030652",
+    "category": "health",
+    "name": "Zdravstvena stanica Sremčica",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030652"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.390589,
+     44.67641
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030653",
+   "properties": {
+    "id": "osm/way/680030653",
+    "category": "health",
+    "name": "Zdravstvena stanica Umka",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030653",
+     "overture/d8346b12-e3a9-40e0-8222-79a0e9fef657"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.307351,
+     44.680576
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030655",
+   "properties": {
+    "id": "osm/way/680030655",
+    "category": "health",
+    "name": "Ambulanta Velika Moštanica",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030655"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.353576,
+     44.665431
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030665",
+   "properties": {
+    "id": "osm/way/680030665",
+    "category": "church",
+    "name": "Crkva rođenja Bogorodice",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030665"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.339937,
+     44.686714
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030669",
+   "properties": {
+    "id": "osm/way/680030669",
+    "category": "mesna_zajednica",
+    "name": "Mesna zajednica „Velika Moštanica”",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030669"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.353336,
+     44.667318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/680030671",
+   "properties": {
+    "id": "osm/way/680030671",
+    "category": "mesna_zajednica",
+    "name": "Mesna zajednica „Umka”",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030671"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.303208,
+     44.678674
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/712599853",
+   "properties": {
+    "id": "osm/way/712599853",
+    "category": "church",
+    "name": "Crkva Preobraženja Gospodnjeg",
+    "source": "osm",
+    "sources": [
+     "osm/way/712599853"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.307716,
+     44.67748
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/770498924",
+   "properties": {
+    "id": "osm/way/770498924",
+    "category": "grocery",
+    "name": "Ivana",
+    "source": "osm",
+    "sources": [
+     "osm/way/770498924"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.234568,
+     44.616764
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/770896721",
+   "properties": {
+    "id": "osm/way/770896721",
+    "category": "grocery",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/way/770896721",
+     "osm/way/770896726"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.260197,
+     44.652614
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/770897032",
+   "properties": {
+    "id": "osm/way/770897032",
+    "category": "church",
+    "name": "stara Crkva Pokrova Presvete Bogorodice",
+    "source": "osm",
+    "sources": [
+     "osm/way/770897032",
+     "osm/way/920269984"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.260059,
+     44.651536
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/932913928",
+   "properties": {
+    "id": "osm/way/932913928",
+    "category": "health",
+    "name": "Dom zdravlja Obrenovac",
+    "source": "osm",
+    "sources": [
+     "osm/way/932913928"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20323,
+     44.656074
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1084195558",
+   "properties": {
+    "id": "osm/way/1084195558",
+    "category": "church",
+    "name": "Crkva Prepodobne Anastasije srpske",
+    "source": "osm",
+    "sources": [
+     "osm/way/1084195558"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202575,
+     44.682531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1084497993",
+   "properties": {
+    "id": "osm/way/1084497993",
+    "category": "grocery",
+    "name": "NS Bomi",
+    "source": "osm",
+    "sources": [
+     "osm/way/1084497993"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.247295,
+     44.65081
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1159983425",
+   "properties": {
+    "id": "osm/way/1159983425",
+    "category": "grocery",
+    "name": "Univerexport",
+    "source": "osm",
+    "sources": [
+     "osm/way/1159983425",
+     "overture/6e9220b7-beb9-4157-bac9-5390824a4491"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.200175,
+     44.65237
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1163735300",
+   "properties": {
+    "id": "osm/way/1163735300",
+    "category": "grocery",
+    "name": "Aroma",
+    "source": "osm",
+    "sources": [
+     "osm/way/1163735300",
+     "overture/a79baba9-44d8-45f3-a9e2-d52952930be1"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.385171,
+     44.681742
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1191916982",
+   "properties": {
+    "id": "osm/way/1191916982",
+    "category": "church",
+    "name": "Hram Sabora srpskih svetitelja",
+    "source": "osm",
+    "sources": [
+     "osm/way/1191916982"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197961,
+     44.648026
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1215394634",
+   "properties": {
+    "id": "osm/way/1215394634",
+    "category": "grocery",
+    "name": "Zvončica BM",
+    "source": "osm",
+    "sources": [
+     "osm/way/1215394634"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.234925,
+     44.649624
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1443930610",
+   "properties": {
+    "id": "osm/way/1443930610",
+    "category": "church",
+    "name": "Crkva brvnara",
+    "source": "osm",
+    "sources": [
+     "osm/way/1443930610",
+     "osm/way/1443930611"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.326678,
+     44.600211
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1443930676",
+   "properties": {
+    "id": "osm/way/1443930676",
+    "category": "church",
+    "name": "Crkva Svete Velikomučenice Nedelje",
+    "source": "osm",
+    "sources": [
+     "osm/way/1443930676",
+     "overture/c60a81e9-0c42-4872-80be-f2b9557ac036"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.299344,
+     44.647683
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "osm/way/1594661555",
+   "properties": {
+    "id": "osm/way/1594661555",
+    "category": "church",
+    "name": null,
+    "source": "osm",
+    "sources": [
+     "osm/way/1594661555"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.362454,
+     44.620717
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/3c8c1559-4f2f-4db1-9726-392adb7d55c3",
+   "properties": {
+    "id": "overture/3c8c1559-4f2f-4db1-9726-392adb7d55c3",
+    "category": "grocery",
+    "name": "Mini Market Mesara Rvati Ulica Vlaska Basta 2B",
+    "source": "overture",
+    "sources": [
+     "overture/3c8c1559-4f2f-4db1-9726-392adb7d55c3"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.191556,
+     44.65865
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/7fb7f5e4-e58b-406e-8af2-6b2b6fc52afd",
+   "properties": {
+    "id": "overture/7fb7f5e4-e58b-406e-8af2-6b2b6fc52afd",
+    "category": "health",
+    "name": "Apoteka Benu",
+    "source": "overture",
+    "sources": [
+     "overture/7fb7f5e4-e58b-406e-8af2-6b2b6fc52afd"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.193064,
+     44.653154
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/6be4e477-1ded-4312-ae7e-3f0c686af029",
+   "properties": {
+    "id": "overture/6be4e477-1ded-4312-ae7e-3f0c686af029",
+    "category": "grocery",
+    "name": "Mere market",
+    "source": "overture",
+    "sources": [
+     "overture/6be4e477-1ded-4312-ae7e-3f0c686af029"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.160766,
+     44.65993
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/e5c939ba-20b9-4d27-b94e-cb6fe35a342e",
+   "properties": {
+    "id": "overture/e5c939ba-20b9-4d27-b94e-cb6fe35a342e",
+    "category": "church",
+    "name": "Crkva Pokrova Presvete Bogorodice Baric",
+    "source": "overture",
+    "sources": [
+     "overture/e5c939ba-20b9-4d27-b94e-cb6fe35a342e"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.242546,
+     44.647336
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/64803077-0707-4b3e-92bf-4fb222d618fc",
+   "properties": {
+    "id": "overture/64803077-0707-4b3e-92bf-4fb222d618fc",
+    "category": "health",
+    "name": "Apoteka Sreckovic",
+    "source": "overture",
+    "sources": [
+     "overture/64803077-0707-4b3e-92bf-4fb222d618fc"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20368,
+     44.66082
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/23b9134a-6c7f-41eb-9ab1-cb741b417857",
+   "properties": {
+    "id": "overture/23b9134a-6c7f-41eb-9ab1-cb741b417857",
+    "category": "grocery",
+    "name": "Bio Dom",
+    "source": "overture",
+    "sources": [
+     "overture/23b9134a-6c7f-41eb-9ab1-cb741b417857"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.20351,
+     44.65531
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/f608bf13-2159-4a85-b969-95444e91e3a1",
+   "properties": {
+    "id": "overture/f608bf13-2159-4a85-b969-95444e91e3a1",
+    "category": "grocery",
+    "name": "Trgovina Trlić",
+    "source": "overture",
+    "sources": [
+     "overture/f608bf13-2159-4a85-b969-95444e91e3a1"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19357,
+     44.65225
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/9e650f33-1d37-4d60-b2f8-c9dcbc6caa00",
+   "properties": {
+    "id": "overture/9e650f33-1d37-4d60-b2f8-c9dcbc6caa00",
+    "category": "grocery",
+    "name": "NS BOMI Centar",
+    "source": "overture",
+    "sources": [
+     "overture/9e650f33-1d37-4d60-b2f8-c9dcbc6caa00"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.193385,
+     44.653088
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/d8714c12-4a83-43d6-a580-75327f15d9e8",
+   "properties": {
+    "id": "overture/d8714c12-4a83-43d6-a580-75327f15d9e8",
+    "category": "health",
+    "name": "Apoteka Iva",
+    "source": "overture",
+    "sources": [
+     "overture/d8714c12-4a83-43d6-a580-75327f15d9e8"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.197026,
+     44.653021
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/86b59602-0374-4ed7-b645-657c5b97bd7a",
+   "properties": {
+    "id": "overture/86b59602-0374-4ed7-b645-657c5b97bd7a",
+    "category": "church",
+    "name": "Crkva sv. Trojice Obrenovac",
+    "source": "overture",
+    "sources": [
+     "overture/86b59602-0374-4ed7-b645-657c5b97bd7a"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.200711,
+     44.654314
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/1dc8a36a-365a-44d5-9dc0-5f234b4da182",
+   "properties": {
+    "id": "overture/1dc8a36a-365a-44d5-9dc0-5f234b4da182",
+    "category": "health",
+    "name": "Prima Medica",
+    "source": "overture",
+    "sources": [
+     "overture/1dc8a36a-365a-44d5-9dc0-5f234b4da182"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.200858,
+     44.654192
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/8a1de8df-3035-4fa1-9d95-83f7af53dd1c",
+   "properties": {
+    "id": "overture/8a1de8df-3035-4fa1-9d95-83f7af53dd1c",
+    "category": "grocery",
+    "name": "Pijaca Obrenovac nova",
+    "source": "overture",
+    "sources": [
+     "overture/8a1de8df-3035-4fa1-9d95-83f7af53dd1c"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202564,
+     44.655546
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/cbc62056-761c-49a9-8e7a-5ba45b4130e5",
+   "properties": {
+    "id": "overture/cbc62056-761c-49a9-8e7a-5ba45b4130e5",
+    "category": "grocery",
+    "name": "Trgovina Trlic prodavnica br. 10",
+    "source": "overture",
+    "sources": [
+     "overture/cbc62056-761c-49a9-8e7a-5ba45b4130e5"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.198078,
+     44.655716
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/169be838-524a-4921-b42d-ebbe3d2954de",
+   "properties": {
+    "id": "overture/169be838-524a-4921-b42d-ebbe3d2954de",
+    "category": "mesna_zajednica",
+    "name": "Mesna zajednica RVATI",
+    "source": "overture",
+    "sources": [
+     "overture/169be838-524a-4921-b42d-ebbe3d2954de"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19815,
+     44.65668
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/6017a7de-2ac5-40fa-ade9-3ab4ae4c5180",
+   "properties": {
+    "id": "overture/6017a7de-2ac5-40fa-ade9-3ab4ae4c5180",
+    "category": "dom_kulture",
+    "name": "Dom Kulture Obrenovac",
+    "source": "overture",
+    "sources": [
+     "overture/6017a7de-2ac5-40fa-ade9-3ab4ae4c5180"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.199576,
+     44.658
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/836cc32f-ed82-4c79-9412-bbf43a2b8e7e",
+   "properties": {
+    "id": "overture/836cc32f-ed82-4c79-9412-bbf43a2b8e7e",
+    "category": "grocery",
+    "name": "Mini Market Mesara Rvati Ulica Vlaska Basta 2B",
+    "source": "overture",
+    "sources": [
+     "overture/836cc32f-ed82-4c79-9412-bbf43a2b8e7e"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.19548,
+     44.65856
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/694a16dd-25bc-4a84-a88b-f71b910caab4",
+   "properties": {
+    "id": "overture/694a16dd-25bc-4a84-a88b-f71b910caab4",
+    "category": "grocery",
+    "name": "Roksandić doo",
+    "source": "overture",
+    "sources": [
+     "overture/694a16dd-25bc-4a84-a88b-f71b910caab4"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.21084,
+     44.66541
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/4775d815-f88d-4a17-ae9f-c76bf6099202",
+   "properties": {
+    "id": "overture/4775d815-f88d-4a17-ae9f-c76bf6099202",
+    "category": "health",
+    "name": "Dr Dragoljub Mandic-Tedi",
+    "source": "overture",
+    "sources": [
+     "overture/4775d815-f88d-4a17-ae9f-c76bf6099202"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.202467,
+     44.67309
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/0bd629c1-ee1f-4577-b05c-3e0fd1952217",
+   "properties": {
+    "id": "overture/0bd629c1-ee1f-4577-b05c-3e0fd1952217",
+    "category": "health",
+    "name": "Centralfarm doo",
+    "source": "overture",
+    "sources": [
+     "overture/0bd629c1-ee1f-4577-b05c-3e0fd1952217"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.35945,
+     44.60997
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/cd98152f-ac59-4bca-98ba-042cc588740b",
+   "properties": {
+    "id": "overture/cd98152f-ac59-4bca-98ba-042cc588740b",
+    "category": "church",
+    "name": "Crkva Sv. Jovana Krstitelja u Meljaku",
+    "source": "overture",
+    "sources": [
+     "overture/cd98152f-ac59-4bca-98ba-042cc588740b",
+     "overture/96b6d8a4-d1df-4c75-8060-8f09396b25f3"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.362546,
+     44.616241
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/fca73c93-ae85-46e5-8ac4-c449e476f2ff",
+   "properties": {
+    "id": "overture/fca73c93-ae85-46e5-8ac4-c449e476f2ff",
+    "category": "health",
+    "name": "Ordinacija Dr Milena Stankovic",
+    "source": "overture",
+    "sources": [
+     "overture/fca73c93-ae85-46e5-8ac4-c449e476f2ff"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381809,
+     44.686763
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "id": "overture/865af1d7-2450-47b5-8273-96ccc49bc8f9",
+   "properties": {
+    "id": "overture/865af1d7-2450-47b5-8273-96ccc49bc8f9",
+    "category": "grocery",
+    "name": "Market Kalimero",
+    "source": "overture",
+    "sources": [
+     "overture/865af1d7-2450-47b5-8273-96ccc49bc8f9",
+     "overture/e1b9ea60-68f0-4857-9fd2-c7eefa6906e0"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.381929,
+     44.688271
+    ]
+   }
+  }
+ ]
+}
