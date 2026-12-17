@@ -19,6 +19,7 @@ export default function CarSelect({ onSelect }: { onSelect: (car: CarId) => void
             <CarBadge car={car} />
             <span className="car-option-brand">{car.brand}</span>
             <span className="car-option-line" aria-hidden="true" />
+            <span className="car-option-tagline">{car.tagline}</span>
           </button>
         ))}
       </div>

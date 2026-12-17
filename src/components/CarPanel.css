@@ -2,7 +2,7 @@
   position: absolute;
   top: 12px;
   left: 52px; /* clear of the zoom buttons */
-  width: 260px;
+  width: 280px;
   max-width: calc(100% - 64px);
   box-sizing: border-box;
   padding: 10px 12px;
@@ -36,6 +36,7 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
+  white-space: nowrap;
   color: #4b5563;
   font-size: 12px;
   font-variant-numeric: tabular-nums;

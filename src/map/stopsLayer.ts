@@ -10,24 +10,10 @@ import type { RoutesData } from "../data/routes";
 import { STOP_CATEGORIES, STOP_CATEGORY_META, type StopCategory } from "../data/stopCategories";
 import { withAlpha } from "./colors";
 
-/** Closer than this (~zoom 14.5), own stops grow and show their order number. */
-const NUMBER_MAX_RESOLUTION = 7;
+/** Closer than this (~zoom 14.5), own stop markers get bigger. */
+const LARGE_MAX_RESOLUTION = 7;
 /** Closer than this (~zoom 16), own stops also show their name. */
 const NAME_MAX_RESOLUTION = 2.5;
-
-const smallMine = Object.fromEntries(
-  STOP_CATEGORIES.map((cat) => [
-    cat,
-    new Style({
-      image: new Circle({
-        radius: 5.5,
-        fill: new Fill({ color: STOP_CATEGORY_META[cat].color }),
-        stroke: new Stroke({ color: "#ffffff", width: 2 }),
-      }),
-      zIndex: 2,
-    }),
-  ]),
-) as Record<StopCategory, Style>;
 
 const smallOther = Object.fromEntries(
   STOP_CATEGORIES.map((cat) => [
@@ -37,22 +23,43 @@ const smallOther = Object.fromEntries(
         radius: 4,
         fill: new Fill({ color: withAlpha(STOP_CATEGORY_META[cat].color, 0.5) }),
         stroke: new Stroke({ color: "rgba(255,255,255,0.7)", width: 1.5 }),
+        declutterMode: "none",
       }),
       zIndex: 1,
     }),
   ]),
 ) as Record<StopCategory, Style>;
 
-const numberedMine = Object.fromEntries(
-  STOP_CATEGORIES.map((cat) => [
-    cat,
-    new Circle({
-      radius: 11,
-      fill: new Fill({ color: STOP_CATEGORY_META[cat].color }),
-      stroke: new Stroke({ color: "#ffffff", width: 2 }),
-    }),
-  ]),
-) as Record<StopCategory, Circle>;
+/**
+ * Own stops: circle in the category colour with the visiting order inside.
+ * Circle = "obstacle" (always drawn, pushes road labels away); number = "none" (always drawn).
+ */
+const markerCache = new Map<string, Style>();
+function numberedMarker(cat: StopCategory, seq: number, large: boolean): Style {
+  const key = `${cat}|${seq}|${large}`;
+  let style = markerCache.get(key);
+  if (!style) {
+    const threeDigits = seq >= 100;
+    style = new Style({
+      image: new Circle({
+        radius: (large ? 12 : 9.5) + (threeDigits ? 1.5 : 0),
+        fill: new Fill({ color: STOP_CATEGORY_META[cat].color }),
+        stroke: new Stroke({ color: "#ffffff", width: 2 }),
+        declutterMode: "obstacle",
+      }),
+      text: new Text({
+        text: String(seq),
+        font: `bold ${large ? 12 : threeDigits ? 9 : 10}px system-ui, sans-serif`,
+        fill: new Fill({ color: "#ffffff" }),
+        stroke: new Stroke({ color: "rgba(0,0,0,0.25)", width: 2 }),
+        declutterMode: "none",
+      }),
+      zIndex: 10000 - seq, // earlier stops on top when they overlap
+    });
+    markerCache.set(key, style);
+  }
+  return style;
+}
 
 export interface StopVisibility {
   mine: CarId;
@@ -79,28 +86,22 @@ export function createStopsLayer(data: RoutesData, vis: StopVisibility) {
     const cat = feature.get("category") as StopCategory;
     if (!vis.isCarVisible(car) || !vis.isCategoryVisible(cat)) return undefined;
     if (car !== vis.mine) return smallOther[cat];
-    if (resolution >= NUMBER_MAX_RESOLUTION) return smallMine[cat];
 
     const seq = feature.get("seq") as number;
+    const marker = numberedMarker(cat, seq, resolution < LARGE_MAX_RESOLUTION);
     const name = feature.get("name") as string | null;
-    const z = 10000 - seq; // earlier stops on top when they overlap
-    const marker = new Style({
-      image: numberedMine[cat],
-      text: new Text({ text: String(seq), font: "bold 11px system-ui, sans-serif", fill: new Fill({ color: "#ffffff" }) }),
-      zIndex: z,
-    });
     if (!name || resolution >= NAME_MAX_RESOLUTION) return marker;
     return [
       marker,
       new Style({
         text: new Text({
           text: name,
-          offsetY: 20,
+          offsetY: 22,
           font: "600 12px system-ui, sans-serif",
           fill: new Fill({ color: "#1d2125" }),
           stroke: new Stroke({ color: "#ffffff", width: 3 }),
         }),
-        zIndex: z,
+        zIndex: 10000 - seq,
       }),
     ];
   };
