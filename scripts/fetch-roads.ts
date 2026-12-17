@@ -6,10 +6,7 @@
  * Run: npm run fetch-roads
  */
 import { writeFile } from "node:fs/promises";
-
-// south, west, north, east — Barič + surrounding villages (Obrenovac, Zabrežje,
-// Mala Moštanica, Konatice, Umka, Sremčica edge). Adjust as the area is confirmed.
-const BBOX = [44.58, 20.15, 44.71, 20.4] as const;
+import { BBOX, overpass, round6 } from "./overpass.ts";
 
 // Drivable roads only; footways, paths, service roads and tracks are excluded
 // to keep the file small. Add "service" or "track" here if needed later.
@@ -19,7 +16,6 @@ const HIGHWAY_TYPES = [
   "tertiary", "tertiary_link", "unclassified", "residential", "living_street",
 ];
 
-const OVERPASS_URL = "https://overpass-api.de/api/interpreter";
 const OUT_FILE = new URL("../public/data/roads.geojson", import.meta.url);
 
 interface OverpassWay {
@@ -29,8 +25,6 @@ interface OverpassWay {
   geometry?: { lat: number; lon: number }[];
 }
 
-const round = (n: number) => Math.round(n * 1e6) / 1e6;
-
 async function main() {
   const query = `
     [out:json][timeout:120];
@@ -39,17 +33,7 @@ async function main() {
   `;
 
   console.log("Querying Overpass…");
-  const res = await fetch(OVERPASS_URL, {
-    method: "POST",
-    headers: {
-      "Content-Type": "application/x-www-form-urlencoded",
-      "User-Agent": "baric-humanitarian-route/0.1",
-    },
-    body: new URLSearchParams({ data: query }),
-  });
-  if (!res.ok) throw new Error(`Overpass error ${res.status}: ${await res.text()}`);
-
-  const { elements } = (await res.json()) as { elements: OverpassWay[] };
+  const elements = await overpass<OverpassWay>(query);
 
   const features = elements
     .filter((el) => el.type === "way" && el.geometry && el.geometry.length > 1)
@@ -64,7 +48,7 @@ async function main() {
       },
       geometry: {
         type: "LineString" as const,
-        coordinates: way.geometry!.map((p) => [round(p.lon), round(p.lat)]),
+        coordinates: way.geometry!.map((p) => [round6(p.lon), round6(p.lat)]),
       },
     }));
 

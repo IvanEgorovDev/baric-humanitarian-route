@@ -1,0 +1,407 @@
+[
+ {
+  "id": "overture/3c8c1559-4f2f-4db1-9726-392adb7d55c3",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Mini Market Mesara Rvati Ulica Vlaska Basta 2B",
+  "lon": 20.191556,
+  "lat": 44.65865,
+  "confidence": 0.55
+ },
+ {
+  "id": "overture/f04f47c6-97a8-476b-9c77-2ae85069136d",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Inter Aman",
+  "lon": 20.184812,
+  "lat": 44.652656,
+  "confidence": 0.97
+ },
+ {
+  "id": "overture/7fb7f5e4-e58b-406e-8af2-6b2b6fc52afd",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Benu",
+  "lon": 20.193064,
+  "lat": 44.653154,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/67a25054-8f13-44ba-bcf4-7d807443e6de",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Lidl",
+  "lon": 20.188964,
+  "lat": 44.649015,
+  "confidence": 1
+ },
+ {
+  "id": "overture/e6d73a97-340d-4832-86d2-03cd197cd9dc",
+  "source": "overture",
+  "category": "grocery",
+  "name": "NS BOMI Marketi",
+  "lon": 20.19035,
+  "lat": 44.64832,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/6be4e477-1ded-4312-ae7e-3f0c686af029",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Mere market",
+  "lon": 20.160766,
+  "lat": 44.65993,
+  "confidence": 0.67
+ },
+ {
+  "id": "overture/e5c939ba-20b9-4d27-b94e-cb6fe35a342e",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Pokrova Presvete Bogorodice Baric",
+  "lon": 20.242546,
+  "lat": 44.647336,
+  "confidence": 0.89
+ },
+ {
+  "id": "overture/1275e434-4b9b-42d2-8fa2-68ab3e8b91ec",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Lidl",
+  "lon": 20.214777,
+  "lat": 44.658069,
+  "confidence": 1
+ },
+ {
+  "id": "overture/d03b32c8-064d-4d97-acd7-b691ef7a7839",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Matic",
+  "lon": 20.204476,
+  "lat": 44.660466,
+  "confidence": 0.8
+ },
+ {
+  "id": "overture/8156df86-3dc2-48e0-9c77-efbbb03faa2e",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Maxi",
+  "lon": 20.204109,
+  "lat": 44.660665,
+  "confidence": 0.8
+ },
+ {
+  "id": "overture/64803077-0707-4b3e-92bf-4fb222d618fc",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Sreckovic",
+  "lon": 20.20368,
+  "lat": 44.66082,
+  "confidence": 0.84
+ },
+ {
+  "id": "overture/a3ef2960-0f8b-45d2-8b9a-7c52da42d48b",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Dr. Max",
+  "lon": 20.203188,
+  "lat": 44.656612,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/4fde39bb-52f1-4c79-8b67-4f6d0a04eae0",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Silazak sv.Duha na apostole Obrenovac",
+  "lon": 20.20597,
+  "lat": 44.6576,
+  "confidence": 0.75
+ },
+ {
+  "id": "overture/04f94a36-e034-4ad4-8bfd-12e406a6f014",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Svete Trojice Obrenovac",
+  "lon": 20.207055,
+  "lat": 44.6561,
+  "confidence": 0.7
+ },
+ {
+  "id": "overture/411e0109-10ff-4245-84e6-c6e7250c3813",
+  "source": "overture",
+  "category": "health",
+  "name": "Zdravlje plus Obrenovac",
+  "lon": 20.204156,
+  "lat": 44.655729,
+  "confidence": 0.64
+ },
+ {
+  "id": "overture/af67da8a-ec39-44e4-b98c-30b160a90d43",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Trgovina Trlic prodavnica br. 12",
+  "lon": 20.203534,
+  "lat": 44.655377,
+  "confidence": 0.69
+ },
+ {
+  "id": "overture/23b9134a-6c7f-41eb-9ab1-cb741b417857",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Bio Dom",
+  "lon": 20.20351,
+  "lat": 44.65531,
+  "confidence": 0.89
+ },
+ {
+  "id": "overture/815da12d-d815-4c99-86c1-e302468f65c1",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Silazak sv.Duha na apostole Obrenovac",
+  "lon": 20.207659,
+  "lat": 44.655443,
+  "confidence": 0.76
+ },
+ {
+  "id": "overture/f608bf13-2159-4a85-b969-95444e91e3a1",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Trgovina Trlić",
+  "lon": 20.19357,
+  "lat": 44.65225,
+  "confidence": 0.58
+ },
+ {
+  "id": "overture/9e650f33-1d37-4d60-b2f8-c9dcbc6caa00",
+  "source": "overture",
+  "category": "grocery",
+  "name": "NS BOMI Centar",
+  "lon": 20.193385,
+  "lat": 44.653088,
+  "confidence": 0.7
+ },
+ {
+  "id": "overture/d8714c12-4a83-43d6-a580-75327f15d9e8",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Iva",
+  "lon": 20.197026,
+  "lat": 44.653021,
+  "confidence": 0.95
+ },
+ {
+  "id": "overture/f7dbbf5c-323a-450e-a089-a08ad5f42a05",
+  "source": "overture",
+  "category": "health",
+  "name": "VIVAmedic",
+  "lon": 20.195737,
+  "lat": 44.650278,
+  "confidence": 0.95
+ },
+ {
+  "id": "overture/ea4a1934-eb62-4e98-8499-8f28647a3330",
+  "source": "overture",
+  "category": "health",
+  "name": "Apoteka Dr.Max",
+  "lon": 20.198212,
+  "lat": 44.651997,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/6e9220b7-beb9-4157-bac9-5390824a4491",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Univerexport",
+  "lon": 20.199965,
+  "lat": 44.652443,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/86b59602-0374-4ed7-b645-657c5b97bd7a",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva sv. Trojice Obrenovac",
+  "lon": 20.200711,
+  "lat": 44.654314,
+  "confidence": 0.84
+ },
+ {
+  "id": "overture/1dc8a36a-365a-44d5-9dc0-5f234b4da182",
+  "source": "overture",
+  "category": "health",
+  "name": "Prima Medica",
+  "lon": 20.200858,
+  "lat": 44.654192,
+  "confidence": 0.74
+ },
+ {
+  "id": "overture/fbd089e8-93e8-423e-ba53-233a32a5e8cc",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Gomex",
+  "lon": 20.201065,
+  "lat": 44.653774,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/8a1de8df-3035-4fa1-9d95-83f7af53dd1c",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Pijaca Obrenovac nova",
+  "lon": 20.202564,
+  "lat": 44.655546,
+  "confidence": 0.52
+ },
+ {
+  "id": "overture/cbc62056-761c-49a9-8e7a-5ba45b4130e5",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Trgovina Trlic prodavnica br. 10",
+  "lon": 20.198078,
+  "lat": 44.655716,
+  "confidence": 0.55
+ },
+ {
+  "id": "overture/169be838-524a-4921-b42d-ebbe3d2954de",
+  "source": "overture",
+  "category": "mesna_zajednica",
+  "name": "Mesna zajednica RVATI",
+  "lon": 20.19815,
+  "lat": 44.65668,
+  "confidence": 0.49
+ },
+ {
+  "id": "overture/6017a7de-2ac5-40fa-ade9-3ab4ae4c5180",
+  "source": "overture",
+  "category": "dom_kulture",
+  "name": "Dom Kulture Obrenovac",
+  "lon": 20.199576,
+  "lat": 44.658,
+  "confidence": 0.86
+ },
+ {
+  "id": "overture/836cc32f-ed82-4c79-9412-bbf43a2b8e7e",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Mini Market Mesara Rvati Ulica Vlaska Basta 2B",
+  "lon": 20.19548,
+  "lat": 44.65856,
+  "confidence": 0.56
+ },
+ {
+  "id": "overture/694a16dd-25bc-4a84-a88b-f71b910caab4",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Roksandić doo",
+  "lon": 20.21084,
+  "lat": 44.66541,
+  "confidence": 0.99
+ },
+ {
+  "id": "overture/4775d815-f88d-4a17-ae9f-c76bf6099202",
+  "source": "overture",
+  "category": "health",
+  "name": "Dr Dragoljub Mandic-Tedi",
+  "lon": 20.202467,
+  "lat": 44.67309,
+  "confidence": 0.92
+ },
+ {
+  "id": "overture/d8346b12-e3a9-40e0-8222-79a0e9fef657",
+  "source": "overture",
+  "category": "health",
+  "name": "Dom zdravlja „Dr Simo Milošević” | Zdravstvena stanica Umka",
+  "lon": 20.307112,
+  "lat": 44.680219,
+  "confidence": 0.77
+ },
+ {
+  "id": "overture/c60a81e9-0c42-4872-80be-f2b9557ac036",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Svete Velikomucenice Nedelje",
+  "lon": 20.299319,
+  "lat": 44.647651,
+  "confidence": 0.55
+ },
+ {
+  "id": "overture/0bd629c1-ee1f-4577-b05c-3e0fd1952217",
+  "source": "overture",
+  "category": "health",
+  "name": "Centralfarm doo",
+  "lon": 20.35945,
+  "lat": 44.60997,
+  "confidence": 0.67
+ },
+ {
+  "id": "overture/cd98152f-ac59-4bca-98ba-042cc588740b",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Sv. Jovana Krstitelja u Meljaku",
+  "lon": 20.362546,
+  "lat": 44.616241,
+  "confidence": 0.8
+ },
+ {
+  "id": "overture/96b6d8a4-d1df-4c75-8060-8f09396b25f3",
+  "source": "overture",
+  "category": "church",
+  "name": "Храм Св. Јована Крститеља у Мељаку",
+  "lon": 20.362,
+  "lat": 44.620677,
+  "confidence": 0.83
+ },
+ {
+  "id": "overture/573ed43c-4ad7-46f7-9cc1-f932219ad92e",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Svete Trojice",
+  "lon": 20.386615,
+  "lat": 44.676559,
+  "confidence": 0.96
+ },
+ {
+  "id": "overture/e2477200-f128-4119-b1ad-8fb857b516eb",
+  "source": "overture",
+  "category": "church",
+  "name": "Crkva Svete Trojice",
+  "lon": 20.386419,
+  "lat": 44.676389,
+  "confidence": 0.84
+ },
+ {
+  "id": "overture/a79baba9-44d8-45f3-a9e2-d52952930be1",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Aroma 70",
+  "lon": 20.385225,
+  "lat": 44.681763,
+  "confidence": 0.8
+ },
+ {
+  "id": "overture/fca73c93-ae85-46e5-8ac4-c449e476f2ff",
+  "source": "overture",
+  "category": "health",
+  "name": "Ordinacija Dr Milena Stankovic",
+  "lon": 20.381809,
+  "lat": 44.686763,
+  "confidence": 0.54
+ },
+ {
+  "id": "overture/865af1d7-2450-47b5-8273-96ccc49bc8f9",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Market Kalimero",
+  "lon": 20.381929,
+  "lat": 44.688271,
+  "confidence": 0.59
+ },
+ {
+  "id": "overture/e1b9ea60-68f0-4857-9fd2-c7eefa6906e0",
+  "source": "overture",
+  "category": "grocery",
+  "name": "Trgovina Trlić",
+  "lon": 20.3816,
+  "lat": 44.68832,
+  "confidence": 0.61
+ }
+]

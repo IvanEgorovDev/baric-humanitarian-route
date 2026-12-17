@@ -39,12 +39,16 @@ After the recent plant explosion in Barič (Obrenovac municipality, Belgrade, Se
 _TBD: final list and how points are chosen._
 
 - **Area:** Barič plus surrounding settlements. Candidates to confirm: Mala Moštanica, Konatice, Zabrežje, Obrenovac town edge, Sremčica, Umka.
-- **What a "stop" is:** _TBD._ Options:
-  - (a) one point per street or street segment, where the car stops and pamphlets go out on foot;
-  - (b) central points per village (shop, church, community centre / mesna zajednica);
-  - (c) a mix of both.
+- **What a "stop" is:** a public place where pamphlets are left. Categories: humanitarian aid posts (no data yet), grocery shops, bus stops, mesna zajednica, dom kulture, pharmacies and clinics, churches.
+- **Capacity:** each car carries 300 pamphlets, so there can be at most **600 stops** in total (300 per car).
+- **Search area:** box 44.58–44.71 N, 20.15–20.40 E (`scripts/overpass.ts`). Keep it as is for now.
+- **Sources** (`npm run fetch-stops` runs all three steps):
+  - OSM via Overpass: `data/sources/osm-stops.json`
+  - Overture Maps Places, latest release, via DuckDB: `data/sources/overture-stops.json`
+  - Hand-edited `data/manual-stops.json`: extra stops (aid posts, gaps such as MZ Barič) and an `exclude` list of bad records
+  - `npm run build-stops` merges them, removes duplicates (priority: manual > OSM > Overture), enforces the 600 cap (bus stops dropped first) and writes `public/data/stops.geojson`.
+  - Google Places can't be used: its terms forbid storing the data locally.
 - **Depot:** start and end point for both cars, e.g. the Barič community centre. _TBD._
-- **Data format:** `src/data/stops.json` (or GeoJSON) with `id`, `name`, `lat`, `lon`, optional `village`, `notes`, `priority`.
 
 ## 6. Routing approach
 
@@ -115,7 +119,6 @@ scripts/
 
 ## 10. Open questions
 
-- How many stops are there, and what counts as a stop (section 5)?
 - Where is the depot? Do both cars start from the same place?
 - Should the two routes be balanced by time, number of stops, or number of pamphlets?
 - Is it one day of distribution or several (multi-day split)?

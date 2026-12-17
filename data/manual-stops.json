@@ -1,0 +1,5 @@
+{
+  "$comment": "Hand-maintained stop data. 'stops': places to add (aid posts, places missing from OSM/Overture) — id (unique slug), name, category (aid_post | grocery | bus_stop | mesna_zajednica | dom_kulture | health | church), lat, lon, optional notes. Tip: in Google Maps right-click a place and click the coordinates to copy 'lat, lon'. Manual stops win over OSM/Overture duplicates and are never dropped by the 600-stop cap. 'exclude': source ids to drop (wrong location, closed, irrelevant), e.g. 'overture/<id>' or 'osm/node/123' — ids are in public/data/stops.geojson (properties.sources). Rebuild with: npm run build-stops",
+  "stops": [],
+  "exclude": []
+}

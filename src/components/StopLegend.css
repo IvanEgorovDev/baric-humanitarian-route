@@ -1,0 +1,49 @@
+.stop-legend {
+  position: absolute;
+  left: 12px;
+  bottom: 28px;
+  margin: 0;
+  padding: 8px 12px 10px;
+  border: none;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.2);
+  font-size: 14px;
+  max-width: calc(100% - 24px);
+  box-sizing: border-box;
+}
+
+.stop-legend legend {
+  float: left;
+  width: 100%;
+  padding: 0 0 4px;
+  font-weight: 600;
+}
+
+.stop-legend-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 3px 0;
+  cursor: pointer;
+}
+
+.stop-legend-dot {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 2px solid #fff;
+  box-shadow: 0 0 0 1px rgba(0, 0, 0, 0.15);
+  flex-shrink: 0;
+}
+
+.stop-legend-label {
+  flex: 1;
+}
+
+.stop-legend-count {
+  color: #6b7280;
+  font-variant-numeric: tabular-nums;
+  min-width: 2ch;
+  text-align: right;
+}

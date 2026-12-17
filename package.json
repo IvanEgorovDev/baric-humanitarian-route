@@ -8,7 +8,11 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "fetch-roads": "node scripts/fetch-roads.ts"
+    "fetch-roads": "node scripts/fetch-roads.ts",
+    "fetch-stops:osm": "node scripts/fetch-osm-stops.ts",
+    "fetch-stops:overture": "node scripts/fetch-overture-stops.ts",
+    "build-stops": "node scripts/build-stops.ts",
+    "fetch-stops": "npm run fetch-stops:osm && npm run fetch-stops:overture && npm run build-stops"
   },
   "dependencies": {
     "ol": "^10.11.0",
@@ -16,6 +20,7 @@
     "react-dom": "^19.3.1"
   },
   "devDependencies": {
+    "@duckdb/node-api": "^2.0.1-r.1",
     "@eslint/js": "^10.0.1",
     "@types/node": "^26.6.12",
     "@types/react": "^19.3.3",
