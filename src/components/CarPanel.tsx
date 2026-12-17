@@ -1,11 +1,13 @@
+import { useState } from "react";
 import { carById, otherCarId, type CarId } from "../data/cars";
-import { formatDuration, type CarRoute } from "../data/routes";
+import { formatDuration, type CarRoute, type RoutesData } from "../data/routes";
+import GoogleMapsLinks from "./GoogleMapsLinks";
 import CarBadge from "./CarBadge";
 import "./CarPanel.css";
 
 interface Props {
   car: CarId;
-  routes: CarRoute[] | null;
+  data: RoutesData | null;
   showOther: boolean;
   onToggleOther: (show: boolean) => void;
   onSwitchCar: () => void;
@@ -14,7 +16,9 @@ interface Props {
 const summary = (r: CarRoute | undefined) =>
   r ? `${r.stopCount} stops · ${(r.distanceM / 1000).toFixed(0)} km · ${formatDuration(r.totalS)}` : "…";
 
-export default function CarPanel({ car, routes, showOther, onToggleOther, onSwitchCar }: Props) {
+export default function CarPanel({ car, data, showOther, onToggleOther, onSwitchCar }: Props) {
+  const [mapsOpen, setMapsOpen] = useState(false);
+  const routes = data?.cars;
   const me = carById(car);
   const other = carById(otherCarId(car));
   const myRoute = routes?.find((r) => r.id === me.id);
@@ -41,6 +45,15 @@ export default function CarPanel({ car, routes, showOther, onToggleOther, onSwit
           {showOther && <span className="car-panel-stats car-panel-stats--sub">{summary(otherRoute)}</span>}
         </span>
       </label>
+
+      {myRoute && data && !mapsOpen && (
+        <button type="button" className="car-panel-gmaps" onClick={() => setMapsOpen(true)}>
+          Open route in Google Maps
+        </button>
+      )}
+      {myRoute && data && mapsOpen && (
+        <GoogleMapsLinks route={myRoute} depot={data.depot} onClose={() => setMapsOpen(false)} />
+      )}
 
       <div className="car-panel-foot">
         <span className="car-panel-depot">

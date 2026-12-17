@@ -106,3 +106,19 @@
 .car-panel-switch:hover {
   background: #f3f4f6;
 }
+
+.car-panel-gmaps {
+  padding: 8px 10px;
+  border: 1px solid #1a73e8;
+  border-radius: 6px;
+  background: #1a73e8;
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.car-panel-gmaps:hover {
+  background: #1765cc;
+}

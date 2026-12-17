@@ -111,7 +111,7 @@ export default function MapView({ car, onSwitchCar }: Props) {
       <div ref={containerRef} className="map-view" />
       <CarPanel
         car={car}
-        routes={data?.cars ?? null}
+        data={data}
         showOther={showOther}
         onToggleOther={setShowOther}
         onSwitchCar={onSwitchCar}
