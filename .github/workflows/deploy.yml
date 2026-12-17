@@ -26,8 +26,6 @@ jobs:
       - run: npm ci
       # Data files (public/data/*.geojson, routes.json) are committed; no fetch/route scripts run in CI.
       - run: npm run build
-        env:
-          BASE_PATH: /${{ github.event.repository.name }}/
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
         with:
