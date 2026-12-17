@@ -18,9 +18,9 @@ After the recent plant explosion in Barič (Obrenovac municipality, Belgrade, Se
 
 | # | Feature | Notes |
 |---|---------|-------|
-| F1 | **Car selection** | Start screen: "I'm in Car 1" / "I'm in Car 2". Remembered in `localStorage`, can be switched. |
+| F1 | **Car selection** | Start screen titled "Select your gender" (a joke). Car 1 is the Renault, Car 2 the Škoda. The choice is remembered in `localStorage`; "Switch car" returns to the picker. |
 | F2 | **Map** | OpenLayers with OpenStreetMap tiles, centered on Barič. |
-| F3 | **Route display** | Shows the selected car's route line along roads and numbered stop markers. The other car's route can be shown faded. |
+| F3 | **Route display** | Shows the selected car's route line and numbered stops. The other car's route can be shown faded with a checkbox, off by default. |
 | F4 | **Live position** | Browser Geolocation API (`watchPosition`) shows the car's position and heading on the map. |
 | F5 | **Stop list and progress** | List of stops in order. Shows the next stop, distance to it, and a "Done" button per stop. Progress saved locally. |
 | F6 | **Auto-advance** _(nice to have)_ | Offer to mark a stop done when the car is within about 50 m of it. |
@@ -48,28 +48,25 @@ _TBD: final list and how points are chosen._
   - Hand-edited `data/manual-stops.json`: extra stops (aid posts, gaps such as MZ Barič) and an `exclude` list of bad records
   - `npm run build-stops` merges them, removes duplicates (priority: manual > OSM > Overture), enforces the 600 cap (bus stops dropped first) and writes `public/data/stops.geojson`.
   - Google Places can't be used: its terms forbid storing the data locally.
-- **Depot:** start and end point for both cars, e.g. the Barič community centre. _TBD._
+- **Depot:** start and end point for both cars: Barička reka 87, Barič (44.64657 N, 20.26388 E, `src/data/depot.ts`).
 
 ## 6. Routing approach
 
 The problem is a **multiple TSP / Vehicle Routing Problem with 2 vehicles**. It should use **road distances**, not straight lines.
 
-### Recommended: compute routes ahead of time (offline script)
+### Implemented: compute routes ahead of time, fully local (`npm run routes`)
 
-1. **Distance matrix:** call a routing engine for driving time/distance between all stops. Options:
-   - OSRM public demo server (`/table` and `/route` endpoints): free, but rate-limited and not for heavy use;
-   - OpenRouteService (free API key);
-   - self-hosted OSRM with a Serbia OSM extract, if needed.
-2. **Solve:** split the stops between 2 cars and order them. Options:
-   - **VROOM** (open-source VRP solver, works with OSRM): best quality, least custom code;
-   - **own heuristic in TypeScript:** cluster into 2 groups (k-means or angle sweep from the depot), then nearest-neighbour plus 2-opt for each car. Fine for fewer than about 200 stops.
-   - Goal: balance total time between the cars (minimise the longer of the two routes), not just total distance.
-3. **Geometry:** get the road polyline for each car's ordered route from `/route`.
-4. **Output:** `src/data/routes.json` with, per car, the ordered stop IDs, a GeoJSON LineString, total distance and estimated time. This file is committed.
+`scripts/build-routes.ts` writes `public/data/routes.json`. No routing API is used.
 
-**Why offline:** the app stays a static site with no backend or API keys in the browser, it loads instantly, and the routes stay the same for everyone during the day.
-
-A script `scripts/build-routes.ts` (run with `npm run routes`) regenerates `routes.json` whenever `stops.json` changes.
+1. **Road graph** from `public/data/roads.geojson`. Edge weight is estimated drive time: length divided by an assumed speed per road class (`scripts/routing/graph.ts`). Respects one-way streets, including OSM's implied ones (roundabouts, motorways).
+2. **Snapping:** each stop and the depot attach to the nearest node of the main road network. Stops more than 250 m from a road are reported.
+3. **Drive-time / distance matrix** between all points, computed with Dijkstra (about 1 s for 360 points).
+4. **Solver** (`scripts/routing/solver.ts`), for 2 cars with the depot as start and finish, up to 300 stops each:
+   - minimizes the longer car's total time (driving plus time at stops), with a small weight on the combined total;
+   - finds one good order through all stops, splits it into the two most even parts, then improves within each route (2-opt, Or-opt) and moves or swaps stops between the cars;
+   - keeps the best of 40 seeded restarts, so results are the same on every run.
+5. **Time at stops** (`SERVICE_TIME_S`): bus stop 1 min; shop, health and church 2 min; MZ and Dom kulture 3 min; aid post 5 min.
+6. **Output:** for each car, the ordered stops with leg distance, leg drive time and arrival offset, the road polyline, and totals.
 
 ### Later option
 Solve in the browser, e.g. "recompute the remaining stops from my current position".
@@ -119,7 +116,6 @@ scripts/
 
 ## 10. Open questions
 
-- Where is the depot? Do both cars start from the same place?
 - Should the two routes be balanced by time, number of stops, or number of pamphlets?
 - Is it one day of distribution or several (multi-day split)?
 - UI language: Serbian (Latin or Cyrillic), English, or both?

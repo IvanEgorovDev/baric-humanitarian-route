@@ -35,13 +35,16 @@ const query = `
 
 /** Order matters: most specific first. */
 function categorize(t: Record<string, string>): StopCategory | null {
+  // MZ admin boundaries share the MZ's name but aren't visitable buildings.
+  if (t.boundary || t.type === "boundary") return null;
+  // Bus stops first: many are named after a nearby MZ / Dom kulture ("МЗ Велика Моштаница").
+  if (t.highway === "bus_stop" || (t.public_transport === "platform" && t.bus === "yes")) return "bus_stop";
   const name = t.name ?? "";
   if (MZ_NAME.test(name)) return "mesna_zajednica";
   if (DK_NAME.test(name)) return "dom_kulture";
   if (/^(pharmacy|clinic|doctors|hospital)$/.test(t.amenity ?? "") || t.healthcare) return "health";
   if (t.amenity === "place_of_worship") return "church";
   if (t.shop) return "grocery";
-  if (t.highway === "bus_stop" || (t.public_transport === "platform" && t.bus === "yes")) return "bus_stop";
   return null;
 }
 

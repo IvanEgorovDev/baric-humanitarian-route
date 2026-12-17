@@ -1,7 +1,7 @@
 {
  "type": "FeatureCollection",
  "attribution": "© OpenStreetMap contributors (ODbL); © Overture Maps Foundation (CDLA-Permissive-2.0)",
- "generated": "2026-12-17T22:32:03.949Z",
+ "generated": "2026-12-17T22:55:57.851Z",
  "maxStops": 600,
  "features": [
   {
@@ -73,13 +73,12 @@
    "id": "osm/node/4712311990",
    "properties": {
     "id": "osm/node/4712311990",
-    "category": "mesna_zajednica",
+    "category": "bus_stop",
     "name": "MZ Velika Moštanica",
     "source": "osm",
     "sources": [
      "osm/node/4712311990",
-     "osm/node/4712311991",
-     "osm/way/680030669"
+     "osm/node/4712311991"
     ]
    },
    "geometry": {
@@ -6854,6 +6853,26 @@
   },
   {
    "type": "Feature",
+   "id": "osm/way/680030669",
+   "properties": {
+    "id": "osm/way/680030669",
+    "category": "mesna_zajednica",
+    "name": "Mesna zajednica „Velika Moštanica”",
+    "source": "osm",
+    "sources": [
+     "osm/way/680030669"
+    ]
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     20.353336,
+     44.667318
+    ]
+   }
+  },
+  {
+   "type": "Feature",
    "id": "osm/way/680030671",
    "properties": {
     "id": "osm/way/680030671",
@@ -7155,26 +7174,6 @@
     "coordinates": [
      20.362454,
      44.620717
-    ]
-   }
-  },
-  {
-   "type": "Feature",
-   "id": "osm/relation/12465850",
-   "properties": {
-    "id": "osm/relation/12465850",
-    "category": "mesna_zajednica",
-    "name": "MZ Barajevo",
-    "source": "osm",
-    "sources": [
-     "osm/relation/12465850"
-    ]
-   },
-   "geometry": {
-    "type": "Point",
-    "coordinates": [
-     20.436612,
-     44.607656
     ]
    }
   },

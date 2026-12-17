@@ -25,6 +25,16 @@ interface OverpassWay {
   geometry?: { lat: number; lon: number }[];
 }
 
+/** 1 = only along the geometry, -1 = only against it, 0 = both ways (incl. OSM implied oneways). */
+function onewayDirection(t: Record<string, string>): 1 | -1 | 0 {
+  if (t.oneway === "-1") return -1;
+  if (t.oneway === "no") return 0;
+  if (t.oneway === "yes" || t.oneway === "1") return 1;
+  if (t.junction === "roundabout" || t.junction === "circular") return 1;
+  if (t.highway === "motorway" || t.highway === "motorway_link") return 1;
+  return 0;
+}
+
 async function main() {
   const query = `
     [out:json][timeout:120];
@@ -44,7 +54,7 @@ async function main() {
         highway: way.tags?.highway ?? null,
         name: way.tags?.name ?? null,
         ref: way.tags?.ref ?? null,
-        oneway: way.tags?.oneway === "yes",
+        oneway: onewayDirection(way.tags ?? {}),
       },
       geometry: {
         type: "LineString" as const,
